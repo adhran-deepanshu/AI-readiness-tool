@@ -1,0 +1,35 @@
+:root{
+--tn-font-sans:"Figtree","Helvetica Neue",Helvetica,Arial,sans-serif;
+--tn-font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+
+--tn-weight-light:300;
+--tn-weight-regular:400;   /* headlines are set REGULAR, not bold */
+--tn-weight-medium:500;
+--tn-weight-semibold:600;
+--tn-weight-bold:700;
+
+/* Display / headline scale (desktop) */
+--tn-size-display:clamp(44px,6.4vw,96px);
+--tn-size-h1:clamp(36px,4.6vw,68px);
+--tn-size-h2:clamp(30px,3.4vw,50px);
+--tn-size-h3:clamp(24px,2.2vw,34px);
+--tn-size-h4:22px;
+--tn-size-lead:clamp(17px,1.35vw,21px);
+--tn-size-body:17px;
+--tn-size-body-sm:15px;
+--tn-size-caption:13px;
+--tn-size-label:12px;      /* uppercase micro-label */
+--tn-size-numeral:clamp(28px,3vw,44px); /* 01–06 index numerals */
+
+--tn-leading-display:1.02;
+--tn-leading-heading:1.1;
+--tn-leading-snug:1.25;
+--tn-leading-body:1.55;
+--tn-leading-loose:1.7;
+
+--tn-tracking-display:-0.025em;
+--tn-tracking-heading:-0.02em;
+--tn-tracking-body:0em;
+--tn-tracking-label:0.14em;  /* ALL-CAPS labels & buttons */
+--tn-tracking-wide:0.2em;
+}

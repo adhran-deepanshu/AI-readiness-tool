@@ -1,0 +1,28 @@
+:root{
+/* 4px base, doubling at the top for editorial whitespace */
+--tn-space-0:0px;
+--tn-space-1:4px;
+--tn-space-2:8px;
+--tn-space-3:12px;
+--tn-space-4:16px;
+--tn-space-5:20px;
+--tn-space-6:24px;
+--tn-space-8:32px;
+--tn-space-10:40px;
+--tn-space-12:48px;
+--tn-space-16:64px;
+--tn-space-20:80px;
+--tn-space-24:96px;
+--tn-space-32:128px;
+--tn-space-40:160px;
+
+/* Layout */
+--tn-container:1320px;
+--tn-container-narrow:880px;
+--tn-gutter:24px;
+--tn-gutter-lg:48px;
+--tn-section-y:clamp(64px,9vw,160px); /* @kind spacing */
+--tn-grid-columns:12; /* @kind other */
+--tn-grid-gap:24px;
+--tn-header-height:88px;
+}

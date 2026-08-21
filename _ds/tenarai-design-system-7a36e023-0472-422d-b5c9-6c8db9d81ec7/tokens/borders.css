@@ -1,0 +1,19 @@
+:root{
+/* The mark is orthogonal — the system is square. Radius is reserved for pills and media. */
+--tn-radius-0:0px;
+--tn-radius-pill:999px;
+--tn-radius-media:8px;
+
+--tn-border-hairline:1px;
+--tn-border-thick:2px;
+--tn-stroke-icon:3.33;      /* diagonal arrow stroke on a 32 grid */
+
+/* Elevation is drawn with lines and value, not blur. Two soft shadows exist for lifted media only. */
+--tn-shadow-none:none;
+--tn-shadow-media:0 24px 60px rgba(0,0,0,.28);
+--tn-shadow-lift:0 2px 0 var(--tn-lime);
+--tn-glow-lime:0 0 0 1px var(--tn-lime), 0 0 32px rgba(140,240,0,.28);
+
+/* Protection gradient for text over imagery / video */
+--tn-scrim:linear-gradient(180deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.28) 45%,rgba(0,0,0,.78) 100%); /* @kind other */
+}

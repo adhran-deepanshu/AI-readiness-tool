@@ -1,0 +1,56 @@
+:root{
+/* --- Base palette (sampled from tenarai.com assets) --- */
+--tn-black:#000000;              /* dominant brand surface */
+--tn-ink-950:#11100E;            /* warm black, raised panel on black */
+--tn-ink-900:#161515;
+--tn-ink-800:#1F1E1C;
+--tn-ink-600:#41403F;            /* hairlines on black */
+--tn-ink-400:#72706E;            /* muted text on black */
+--tn-ink-200:#B4B0AC;            /* secondary text on black */
+--tn-bone:#F5F0EB;               /* warm off-white: text on black, light surface */
+--tn-bone-dim:#E4DED7;
+--tn-white:#FFFFFF;
+--tn-lime:#8CF000;               /* the single brand accent */
+--tn-lime-dim:#6FC000;
+--tn-lime-wash:#EDFFCC;
+
+/* --- Iridescent / hero spectrum (from the brand chrome renders) --- */
+--tn-steel:#7AB1C4;
+--tn-azure:#3184C3;
+--tn-indigo:#1612B4;
+--tn-midnight:#03071F;
+--tn-prism-magenta:#7C2CC8;
+--tn-prism-rose:#F79A8C;
+
+/* --- Semantic aliases: default (dark) context --- */
+--tn-surface:var(--tn-black);
+--tn-surface-raised:var(--tn-ink-950);
+--tn-surface-inverse:var(--tn-bone);
+--tn-text:var(--tn-bone);
+--tn-text-muted:var(--tn-ink-200);
+--tn-text-faint:var(--tn-ink-400);
+--tn-text-inverse:var(--tn-black);
+--tn-accent:var(--tn-lime);
+--tn-accent-text:var(--tn-black);
+--tn-border:var(--tn-ink-600);
+--tn-border-strong:var(--tn-ink-200);
+--tn-focus:var(--tn-lime);
+
+/* --- Rain-line texture (signature black background) --- */
+--tn-rain-line:rgba(180,176,172,.20);
+--tn-rain-line-bright:rgba(245,240,235,.38);
+}
+/* Light context: flip semantics, palette unchanged. */
+.tn-light{
+--tn-surface:var(--tn-bone);
+--tn-surface-raised:var(--tn-white);
+--tn-surface-inverse:var(--tn-black);
+--tn-text:var(--tn-black);
+--tn-text-muted:var(--tn-ink-600);
+--tn-text-faint:var(--tn-ink-400);
+--tn-text-inverse:var(--tn-bone);
+--tn-border:rgba(0,0,0,.14);
+--tn-border-strong:var(--tn-black);
+--tn-rain-line:rgba(0,0,0,.10);
+--tn-rain-line-bright:rgba(0,0,0,.22);
+}

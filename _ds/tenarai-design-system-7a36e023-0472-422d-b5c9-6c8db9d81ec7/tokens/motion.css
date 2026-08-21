@@ -1,0 +1,10 @@
+:root{
+--tn-dur-fast:120ms; /* @kind other */
+--tn-dur-base:220ms; /* @kind other */
+--tn-dur-slow:420ms; /* @kind other */
+--tn-dur-reveal:700ms; /* @kind other */
+--tn-ease-standard:cubic-bezier(.22,.61,.36,1); /* @kind other */
+--tn-ease-out:cubic-bezier(.16,1,.3,1); /* @kind other */
+--tn-ease-in-out:cubic-bezier(.65,0,.35,1); /* @kind other */
+--tn-arrow-travel:4px;   /* diagonal arrow nudge on hover */
+}

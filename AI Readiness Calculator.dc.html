@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/tenarai-design-system-7a36e023-0472-422d-b5c9-6c8db9d81ec7/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/tenarai-design-system-7a36e023-0472-422d-b5c9-6c8db9d81ec7/tokens/colors.css">
+<link rel="stylesheet" href="_ds/tenarai-design-system-7a36e023-0472-422d-b5c9-6c8db9d81ec7/tokens/typography.css">
+<link rel="stylesheet" href="_ds/tenarai-design-system-7a36e023-0472-422d-b5c9-6c8db9d81ec7/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/tenarai-design-system-7a36e023-0472-422d-b5c9-6c8db9d81ec7/tokens/borders.css">
+<link rel="stylesheet" href="_ds/tenarai-design-system-7a36e023-0472-422d-b5c9-6c8db9d81ec7/tokens/motion.css">
+<link rel="stylesheet" href="_ds/tenarai-design-system-7a36e023-0472-422d-b5c9-6c8db9d81ec7/tokens/base.css">
+<link rel="stylesheet" href="_ds/tenarai-design-system-7a36e023-0472-422d-b5c9-6c8db9d81ec7/styles.css">
+<script src="_ds/tenarai-design-system-7a36e023-0472-422d-b5c9-6c8db9d81ec7/_ds_bundle.js"></script>
+<style>
+html,body{margin:0;padding:0;background:#000000}
+body{font-family:var(--tn-font-sans);color:#F5F0EB;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#8CF000;text-decoration:none}
+a:hover{color:#F5F0EB}
+button{font-family:var(--tn-font-sans)}
+@keyframes tnRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+</style>
+</helmet>
+<div style="min-height:100vh;background:#000000;color:#F5F0EB;background-image:repeating-linear-gradient(90deg,rgba(180,176,172,.16) 0 1px,transparent 1px 9px),repeating-linear-gradient(90deg,rgba(245,240,235,.10) 0 1px,transparent 1px 53px);background-size:100% 340px,100% 620px;background-repeat:repeat-x;background-position:top left">
+
+<div style="position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px clamp(20px,4vw,48px);background:rgba(0,0,0,.72);backdrop-filter:blur(14px);border-bottom:1px solid #41403F">
+<div style="display:flex;align-items:center;gap:18px">
+<x-import component-from-global-scope="TenaraiDesignSystem_7a36e0.Logo" variant="lockup" height="17" color="#F5F0EB" hint-size="113px,17px"></x-import>
+<span style="width:1px;height:16px;background:#41403F"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#B4B0AC">AI Readiness</span>
+</div>
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E">{{ headerRight }}</span>
+</div>
+
+<div style="height:2px;background:#161515"><div style="height:2px;background:#8CF000;width:{{ progressPct }}%;transition:width 320ms cubic-bezier(.22,.61,.36,1)"></div></div>
+
+<sc-if value="{{ isIntro }}" hint-placeholder-val="{{ true }}">
+<section style="max-width:1320px;margin:0 auto;padding:clamp(48px,8vw,120px) clamp(20px,4vw,48px) 96px">
+<div style="display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,96px);align-items:start">
+
+<div style="display:flex;flex-direction:column;gap:32px;max-width:720px">
+<x-import component-from-global-scope="TenaraiDesignSystem_7a36e0.Eyebrow" tone="accent" hint-size="auto,15px">Employee assessment · 2026</x-import>
+<h1 style="margin:0;font-size:clamp(36px,4.6vw,68px);font-weight:400;line-height:1.06;letter-spacing:-.025em">Where do you actually stand with AI?</h1>
+<p style="margin:0;font-size:clamp(17px,1.35vw,21px);line-height:1.55;color:#B4B0AC;max-width:640px;text-wrap:pretty">Twenty questions across the seven capabilities that the current research can actually measure. At the end you get a score out of 100, the stage it puts you in, the three gaps costing you the most, and a ninety-day plan to close them.</p>
+<p style="margin:0;font-size:17px;line-height:1.55;color:#72706E;max-width:600px;text-wrap:pretty">It will not flatter you. Every question is scored against published behaviour, and the scoring is built to catch the gap between how good people say they are and how good they test.</p>
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:8px">
+<x-import component-from-global-scope="TenaraiDesignSystem_7a36e0.Button" variant="primary" size="lg" arrow="{{ true }}" onClick="{{ onBegin }}" hint-size="230px,50px">{{ beginLabel }}</x-import>
+<sc-if value="{{ hasSaved }}"><button onClick="{{ onRestart }}" style="padding:18px 24px;background:transparent;color:#B4B0AC;border:1px solid #41403F;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;cursor:pointer" style-hover="border-color:#8CF000;color:#8CF000">Start over</button></sc-if>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:32px;padding-top:32px;border-top:1px solid #1F1E1C">
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:clamp(28px,3vw,40px);font-weight:300;line-height:1;letter-spacing:-.02em">20</span><span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E">Questions</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:clamp(28px,3vw,40px);font-weight:300;line-height:1;letter-spacing:-.02em">7 min</span><span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E">To complete</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:clamp(28px,3vw,40px);font-weight:300;line-height:1;letter-spacing:-.02em">9</span><span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E">Sources behind it</span></div>
+</div>
+
+<p style="margin:0;font-size:13px;line-height:1.6;color:#72706E;max-width:560px">Your answers stay in this browser. Nothing is sent anywhere.</p>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:0;border-top:1px solid #41403F">
+<div style="display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:20px 0 14px"><span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#B4B0AC">What is measured</span><span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E">Weight</span></div>
+<div style="display:flex;align-items:baseline;gap:20px;padding:18px 0;border-top:1px solid #1F1E1C"><span style="font-size:20px;font-weight:300;color:#72706E;min-width:34px">01</span><span style="flex:1;font-size:16px;line-height:1.35">Critical evaluation and verification</span><span style="font-size:16px;color:#8CF000">20</span></div>
+<div style="display:flex;align-items:baseline;gap:20px;padding:18px 0;border-top:1px solid #1F1E1C"><span style="font-size:20px;font-weight:300;color:#72706E;min-width:34px">02</span><span style="flex:1;font-size:16px;line-height:1.35">Direction quality</span><span style="font-size:16px;color:#8CF000">15</span></div>
+<div style="display:flex;align-items:baseline;gap:20px;padding:18px 0;border-top:1px solid #1F1E1C"><span style="font-size:20px;font-weight:300;color:#72706E;min-width:34px">03</span><span style="flex:1;font-size:16px;line-height:1.35">Iteration and refinement</span><span style="font-size:16px;color:#8CF000">15</span></div>
+<div style="display:flex;align-items:baseline;gap:20px;padding:18px 0;border-top:1px solid #1F1E1C"><span style="font-size:20px;font-weight:300;color:#72706E;min-width:34px">04</span><span style="flex:1;font-size:16px;line-height:1.35">Delegation judgment and work redesign</span><span style="font-size:16px;color:#8CF000">15</span></div>
+<div style="display:flex;align-items:baseline;gap:20px;padding:18px 0;border-top:1px solid #1F1E1C"><span style="font-size:20px;font-weight:300;color:#72706E;min-width:34px">05</span><span style="flex:1;font-size:16px;line-height:1.35">Automation and agent capability</span><span style="font-size:16px;color:#8CF000">15</span></div>
+<div style="display:flex;align-items:baseline;gap:20px;padding:18px 0;border-top:1px solid #1F1E1C"><span style="font-size:20px;font-weight:300;color:#72706E;min-width:34px">06</span><span style="flex:1;font-size:16px;line-height:1.35">Usage depth and breadth</span><span style="font-size:16px;color:#8CF000">10</span></div>
+<div style="display:flex;align-items:baseline;gap:20px;padding:18px 0;border-top:1px solid #1F1E1C;border-bottom:1px solid #1F1E1C"><span style="font-size:20px;font-weight:300;color:#72706E;min-width:34px">07</span><span style="flex:1;font-size:16px;line-height:1.35">Responsible use and data judgment</span><span style="font-size:16px;color:#8CF000">10</span></div>
+<div style="margin-top:32px;padding:28px;border:1px solid #41403F;background:#11100E;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#8CF000">What this is not</span>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#B4B0AC;text-wrap:pretty">This will never tell you that you are in the top X%. No study in the research publishes an individual percentile distribution, so a percentile here would be invented. You get band shares that were actually measured, and the citation for each one.</p>
+</div>
+</div>
+
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ isQuiz }}">
+<section style="max-width:900px;margin:0 auto;padding:clamp(40px,7vw,88px) clamp(20px,4vw,48px) 88px;min-height:72vh;display:flex;flex-direction:column;justify-content:center">
+<div style="display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding-bottom:20px;border-bottom:1px solid #41403F">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#8CF000">{{ q.dimLabel }}</span>
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E">{{ q.counter }}</span>
+</div>
+
+<h2 style="margin:36px 0 0;font-size:clamp(24px,2.6vw,38px);font-weight:400;line-height:1.18;letter-spacing:-.02em;max-width:760px;text-wrap:pretty">{{ q.text }}</h2>
+<p style="margin:16px 0 0;font-size:16px;line-height:1.55;color:#72706E;max-width:640px;text-wrap:pretty">{{ q.sub }}</p>
+
+<div style="display:flex;flex-direction:column;gap:10px;margin-top:36px">
+<sc-for list="{{ q.opts }}" as="opt" hint-placeholder-count="4">
+<button onClick="{{ opt.onPick }}" style="display:flex;align-items:center;gap:18px;width:100%;text-align:left;padding:18px 20px;background:{{ opt.bg }};color:{{ opt.fg }};border:1px solid {{ opt.bc }};border-radius:0;cursor:pointer;font-size:16px;line-height:1.4;transition:border-color 220ms cubic-bezier(.22,.61,.36,1),background 120ms linear" style-hover="border-color:#8CF000">
+<span style="width:16px;height:16px;flex:none;border:1px solid {{ opt.mbc }};background:{{ opt.mbg }}"></span>
+<span style="flex:1">{{ opt.label }}</span>
+<span style="font-size:12px;letter-spacing:.1em;color:#41403F">{{ opt.key }}</span>
+</button>
+</sc-for>
+</div>
+
+<div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:36px">
+<button onClick="{{ onBack }}" style="padding:14px 20px;background:transparent;color:#72706E;border:1px solid #1F1E1C;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;cursor:pointer" style-hover="border-color:#41403F;color:#B4B0AC">Back</button>
+<sc-if value="{{ q.isMulti }}">
+<x-import component-from-global-scope="TenaraiDesignSystem_7a36e0.Button" variant="primary" size="md" arrow="{{ true }}" onClick="{{ onNext }}" hint-size="150px,44px">{{ q.nextLabel }}</x-import>
+</sc-if>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ isResults }}">
+<section style="max-width:1320px;margin:0 auto;padding:clamp(40px,6vw,88px) clamp(20px,4vw,48px) 120px;animation:tnRise 700ms cubic-bezier(.16,1,.3,1) both">
+
+<div style="display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:start;padding-bottom:64px;border-bottom:1px solid #41403F">
+<div style="display:flex;flex-direction:column;gap:12px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#B4B0AC">Individual capability score</span>
+<div style="display:flex;align-items:baseline;gap:10px"><span style="font-size:clamp(96px,15vw,196px);font-weight:300;line-height:.86;letter-spacing:-.035em;color:#8CF000">{{ scoreText }}</span><span style="font-size:clamp(24px,3vw,40px);font-weight:300;color:#41403F">/100</span></div>
+<div style="display:flex;align-items:baseline;gap:14px;margin-top:8px"><span style="font-size:20px;font-weight:300;color:#72706E">{{ stage.num }}</span><span style="font-size:clamp(24px,2.4vw,34px);font-weight:400;letter-spacing:-.02em">{{ stage.name }}</span></div>
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E">Band {{ stage.range }}</span>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:28px">
+<p style="margin:0;font-size:clamp(17px,1.35vw,21px);line-height:1.55;color:#F5F0EB;text-wrap:pretty">{{ stage.blurb }}</p>
+<div style="display:flex;flex-direction:column;gap:12px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#8CF000">Where this band sits</span>
+<div style="display:flex;height:38px;border:1px solid #41403F">
+<sc-for list="{{ distSegments }}" as="seg" hint-placeholder-count="3">
+<div style="flex:{{ seg.grow }} 1 0;background:{{ seg.bg }};border-right:1px solid #41403F;display:flex;align-items:center;justify-content:center;overflow:hidden"><span style="font-size:12px;font-weight:500;letter-spacing:.06em;color:{{ seg.fg }};white-space:nowrap">{{ seg.pct }}</span></div>
+</sc-for>
+</div>
+<div style="display:flex;gap:16px;flex-wrap:wrap">
+<sc-for list="{{ distSegments }}" as="seg" hint-placeholder-count="3">
+<span style="font-size:12px;line-height:1.4;color:{{ seg.labelFg }}">{{ seg.label }}</span>
+</sc-for>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#72706E;text-wrap:pretty">{{ stage.share }}</p>
+</div>
+<sc-if value="{{ hasAdjustments }}">
+<div style="padding:24px;border:1px solid #41403F;background:#11100E;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#8CF000">Adjustments applied to your score</span>
+<sc-for list="{{ adjustments }}" as="adj" hint-placeholder-count="1">
+<p style="margin:0;font-size:15px;line-height:1.6;color:#B4B0AC;text-wrap:pretty">{{ adj }}</p>
+</sc-for>
+</div>
+</sc-if>
+</div>
+</div>
+
+<div style="padding:64px 0;border-bottom:1px solid #41403F">
+<div style="display:flex;flex-direction:column;gap:8px;margin-bottom:36px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#B4B0AC">Breakdown</span>
+<h3 style="margin:0;font-size:clamp(24px,2.2vw,34px);font-weight:400;letter-spacing:-.02em">Seven dimensions, weighted</h3>
+</div>
+<sc-for list="{{ dimRows }}" as="d" hint-placeholder-count="7">
+<div style="display:grid;grid-template-columns:minmax(0,1fr) 72px;gap:24px;align-items:center;padding:18px 0;border-top:1px solid #1F1E1C">
+<div style="display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap"><span style="font-size:16px;line-height:1.3">{{ d.label }}</span><span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E">weight {{ d.weight }}</span></div>
+<div style="height:6px;background:#1F1E1C"><div style="height:6px;width:{{ d.pct }}%;background:{{ d.color }};transition:width 700ms cubic-bezier(.16,1,.3,1)"></div></div>
+</div>
+<span style="font-size:24px;font-weight:300;text-align:right;color:{{ d.color }}">{{ d.score }}</span>
+</div>
+</sc-for>
+</div>
+
+<div style="padding:64px 0;border-bottom:1px solid #41403F">
+<div style="display:flex;flex-direction:column;gap:8px;margin-bottom:36px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#B4B0AC">Priority</span>
+<h3 style="margin:0;font-size:clamp(24px,2.2vw,34px);font-weight:400;letter-spacing:-.02em">The three gaps costing you the most</h3>
+<p style="margin:8px 0 0;font-size:16px;line-height:1.55;color:#72706E;max-width:680px;text-wrap:pretty">Ranked by points recoverable, not by how low the score looks. A weak dimension that carries little weight is not where your next quarter should go.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+<sc-for list="{{ gaps }}" as="g" hint-placeholder-count="3">
+<article style="display:flex;flex-direction:column;gap:20px;padding:32px;background:#11100E;border:1px solid #41403F;min-height:280px" style-hover="border-color:#8CF000">
+<div style="display:flex;align-items:baseline;gap:14px"><span style="font-size:clamp(28px,3vw,40px);font-weight:300;line-height:1;color:#8CF000">{{ g.rank }}</span><span style="flex:1;height:1px;background:#41403F"></span><span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E;white-space:nowrap">+{{ g.recoverable }} pts</span></div>
+<h4 style="margin:0;font-size:22px;font-weight:400;line-height:1.25;letter-spacing:-.02em">{{ g.label }}</h4>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#B4B0AC;flex:1;text-wrap:pretty">{{ g.why }}</p>
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E">You scored {{ g.score }} of 100</span>
+</article>
+</sc-for>
+</div>
+</div>
+
+<div style="padding:64px 0;border-bottom:1px solid #41403F">
+<div style="display:flex;flex-direction:column;gap:8px;margin-bottom:36px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#B4B0AC">Plan</span>
+<h3 style="margin:0;font-size:clamp(24px,2.2vw,34px);font-weight:400;letter-spacing:-.02em">Ninety days, one focus at a time</h3>
+<p style="margin:8px 0 0;font-size:16px;line-height:1.55;color:#72706E;max-width:680px;text-wrap:pretty">Sequenced, because these capabilities build on each other. Each window has a checkpoint you can actually answer yes or no to.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:#000000;border:1px solid #41403F">
+<sc-for list="{{ phases }}" as="p" hint-placeholder-count="3">
+<div style="display:flex;flex-direction:column;gap:24px;padding:36px;background:#000000;outline:1px solid #41403F">
+<div style="display:flex;flex-direction:column;gap:10px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#8CF000">{{ p.window }}</span>
+<h4 style="margin:0;font-size:22px;font-weight:400;line-height:1.25;letter-spacing:-.02em">{{ p.focus }}</h4>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<sc-for list="{{ p.moves }}" as="m" hint-placeholder-count="3">
+<div style="display:flex;gap:14px;align-items:flex-start"><span style="width:6px;height:6px;flex:none;margin-top:8px;background:#8CF000"></span><p style="margin:0;font-size:15px;line-height:1.6;color:#B4B0AC;text-wrap:pretty">{{ m.text }}</p></div>
+</sc-for>
+</div>
+<div style="margin-top:auto;padding-top:20px;border-top:1px solid #1F1E1C;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E">Checkpoint</span>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#F5F0EB;text-wrap:pretty">{{ p.checkpoint }}</p>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+
+<sc-if value="{{ benchmarksOn }}">
+<div style="padding:64px 0;border-bottom:1px solid #41403F">
+<div style="display:flex;flex-direction:column;gap:8px;margin-bottom:36px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#B4B0AC">Benchmarks</span>
+<h3 style="margin:0;font-size:clamp(24px,2.2vw,34px);font-weight:400;letter-spacing:-.02em">Your answers against the published figures</h3>
+<p style="margin:8px 0 0;font-size:16px;line-height:1.55;color:#72706E;max-width:680px;text-wrap:pretty">Only where a real figure exists. Populations differ from yours in every case, so read these as direction, not as a ranking.</p>
+</div>
+<sc-for list="{{ benchmarks }}" as="b" hint-placeholder-count="6">
+<div style="display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,.7fr);gap:28px;align-items:start;padding:26px 0;border-top:1px solid #1F1E1C">
+<span style="font-size:clamp(26px,2.6vw,36px);font-weight:300;line-height:1;letter-spacing:-.02em;color:#8CF000">{{ b.stat }}</span>
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="margin:0;font-size:16px;line-height:1.5;text-wrap:pretty">{{ b.claim }}</p>
+<span style="font-size:13px;line-height:1.5;color:#72706E">{{ b.src }}</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;padding-left:24px;border-left:1px solid #1F1E1C">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#72706E">You said</span>
+<span style="font-size:16px;line-height:1.4;color:#F5F0EB">{{ b.you }}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<div style="padding:64px 0 0;display:flex;flex-direction:column;gap:36px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:start">
+<div style="display:flex;flex-direction:column;gap:16px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#8CF000">Take it with you</span>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#B4B0AC;max-width:520px;text-wrap:pretty">A plain-text summary — score, stage, breakdown, your three gaps and the ninety-day plan — copied to your clipboard, ready to paste into a doc or a message to your manager.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:4px">
+<x-import component-from-global-scope="TenaraiDesignSystem_7a36e0.Button" variant="primary" size="md" arrow="{{ true }}" onClick="{{ onCopy }}" hint-size="200px,44px">{{ copyLabel }}</x-import>
+<button onClick="{{ onRestart }}" style="padding:14px 24px;background:transparent;color:#B4B0AC;border:1px solid #41403F;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;cursor:pointer" style-hover="border-color:#8CF000;color:#8CF000">Retake</button>
+</div>
+</div>
+<sc-if value="{{ methodologyOn }}">
+<div style="padding:32px;border:1px solid #41403F;background:#11100E;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#8CF000">How this is scored</span>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#B4B0AC;text-wrap:pretty">Score = 0.20 evaluation + 0.15 direction + 0.15 iteration + 0.15 delegation + 0.15 automation + 0.10 usage + 0.10 responsible use. Weights follow the strength of the evidence behind each dimension, not its intuitive importance.</p>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#B4B0AC;text-wrap:pretty">Environment is deliberately excluded. Manager modelling, incentives, governance and tool access all move measured proficiency hard — Microsoft's model attributes roughly two thirds of AI impact to organisational factors — but folding them in would tell a capable person in a badly run team that they are the problem. That number belongs to your employer, not to you.</p>
+<p style="margin:0;font-size:13px;line-height:1.6;color:#72706E;text-wrap:pretty">Sources: Microsoft Work Trend Index 2026 · Section, The AI Proficiency Report, June 2026 · Anthropic, AI Fluency Index, Feb 2026 · Gallup Q2 2026 · Skillsoft, June 2026 · Workera, May 2026 · Deloitte, Jan 2026 · Kyndryl, June 2026 · Cisco AI Readiness Index 2025.</p>
+</div>
+</sc-if>
+</div>
+</div>
+
+</section>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;tone&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;warm&quot;,&quot;blunt&quot;],&quot;default&quot;:&quot;warm&quot;,&quot;tsType&quot;:&quot;\&quot;warm\&quot; | \&quot;blunt\&quot;&quot;,&quot;section&quot;:&quot;Copy&quot;},&quot;showBenchmarks&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Results&quot;},&quot;showMethodology&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Results&quot;}}">
+const LIME = "#8CF000", BONE = "#F5F0EB", INK4 = "#72706E", INK6 = "#41403F";
+
+const DIMS = [
+  { id: "D4", w: 0.20, label: "Critical evaluation and verification", short: "Evaluation" },
+  { id: "D2", w: 0.15, label: "Direction quality", short: "Direction" },
+  { id: "D3", w: 0.15, label: "Iteration and refinement", short: "Iteration" },
+  { id: "D5", w: 0.15, label: "Delegation judgment and work redesign", short: "Delegation" },
+  { id: "D6", w: 0.15, label: "Automation and agent capability", short: "Automation" },
+  { id: "D1", w: 0.10, label: "Usage depth and breadth", short: "Usage" },
+  { id: "D7", w: 0.10, label: "Responsible use and data judgment", short: "Responsible use" }
+];
+
+const o = (label, score) => ({ label, score });
+
+const ITEMS = [
+  { id: "q1", dim: "D1", text: "In the last 30 days, how often did you use an AI assistant for work?",
+    opts: [o("Never", 0), o("A few times", 25), o("Weekly", 50), o("A few times a week", 75), o("Daily", 100)],
+    bench: { stat: "30%", claim: "of US workers use AI at work a few times a week or more. 15% use it daily.", src: "Gallup, Q2 2026 · n=22,573 · ±0.9pp · all employed US adults" } },
+  { id: "q2", dim: "D1", multi: true, text: "Which of these have you used AI for in the last 30 days?",
+    sub: "Select all that apply. Breadth of task type is measured separately from frequency.",
+    opts: [o("Writing or editing", 0), o("Research or looking things up", 0), o("Analysis of data", 0), o("Summarising documents", 0), o("Coding or scripting", 0), o("Planning or project work", 0), o("Customer or client communication", 0), o("Design or visual work", 0)] },
+  { id: "q5", dim: "D2", text: "Think of your last substantial AI session. Did you state the goal or desired outcome before asking for the work?",
+    opts: [o("Yes, explicitly", 100), o("Roughly", 50), o("No", 0)] },
+  { id: "q7", dim: "D2", text: "Do you ever tell the AI how you want it to work with you?",
+    sub: "For example: push back if my assumptions are wrong, show your reasoning first, tell me what you are uncertain about.",
+    opts: [o("Usually", 100), o("Sometimes", 66), o("Rarely", 33), o("Never", 0)],
+    bench: { stat: "30%", claim: "of real Claude.ai conversations show the user setting terms of collaboration at all.", src: "Anthropic, AI Fluency Index, Feb 2026 · n=9,830 conversations · behaviourally observed" } },
+  { id: "q8", dim: "D2", text: "When you need a specific structure — length, format, sections — do you say so up front?",
+    opts: [o("Always", 100), o("Usually", 75), o("Sometimes", 40), o("Rarely", 0)] },
+  { id: "q10", dim: "D3", text: "Think of your last three AI sessions. In how many did you go back and forth more than twice to improve the answer?",
+    opts: [o("None of them", 0), o("One", 33), o("Two", 66), o("All three", 100)] },
+  { id: "q11", dim: "D3", text: "When an AI's first answer is roughly right but not good enough, what do you usually do?",
+    opts: [o("Refine it with the AI", 100), o("Fix it myself", 60), o("Start over from scratch", 30), o("Use it as it is", 0)] },
+  { id: "q13", dim: "D4", text: "Do you treat AI output as a starting point you remain responsible for, or as a finished answer?",
+    opts: [o("Always a starting point", 100), o("Usually a starting point", 70), o("Depends on the task", 40), o("Usually a finished answer", 0)],
+    bench: { stat: "86%", claim: "of AI users say they treat AI output as a starting point and stay responsible for the thinking.", src: "Microsoft Work Trend Index 2026 · n=20,000 · self-reported, so likely generous" } },
+  { id: "q14", dim: "D4", text: "In the last 30 days, how many times did you independently verify a factual claim an AI made?",
+    sub: "Checked a source, ran the numbers yourself, or asked a colleague who would know.",
+    opts: [o("Never", 0), o("1–3 times", 40), o("4–10 times", 75), o("11 or more", 100)] },
+  { id: "q16", dim: "D4", text: "In the last 30 days, how many times did you notice an AI output was missing important context and say so?",
+    opts: [o("Never", 0), o("Once or twice", 40), o("3–5 times", 75), o("6 or more", 100)] },
+  { id: "q17", dim: "D4", text: "When AI produces something polished and professional-looking, do you scrutinise it more, the same, or less than a rough draft?",
+    sub: "Answer how you actually behave, not how you would like to.",
+    opts: [o("More", 100), o("The same", 50), o("Less", 0)] },
+  { id: "q19", dim: "D5", text: "Before starting a piece of work, do you deliberately pause to decide what the AI should do and what you should do?",
+    opts: [o("Routinely", 100), o("Sometimes", 60), o("Rarely", 25), o("Never", 0)],
+    bench: { stat: "53% / 33%", claim: "of Microsoft's Frontier Professionals versus everyone else pause to allocate work between human and AI before starting.", src: "Microsoft Work Trend Index 2026 · n=20,000 · self-classified groups" } },
+  { id: "q20", dim: "D5", text: "Do you intentionally do some work without AI to keep your own skills sharp?",
+    opts: [o("Regularly", 100), o("Occasionally", 50), o("No", 0)] },
+  { id: "q21", dim: "D5", text: "In the last 90 days, have you changed how a recurring task in your job gets done because of AI?",
+    sub: "Changed the shape of the task — not the same task done faster.",
+    opts: [o("Yes, more than one", 100), o("Yes, one", 70), o("No", 0)] },
+  { id: "q25", dim: "D6", text: "In the last 90 days, have you set up anything that runs without you re-prompting it each time?",
+    sub: "A saved assistant, a custom GPT or Gem, an automation, a scheduled agent.",
+    opts: [o("Yes, more than one", 100), o("Yes, one", 70), o("No", 20), o("Not sure what this means", 0)],
+    bench: { stat: "13%", claim: "of US knowledge workers have set up any kind of automated workflow.", src: "Section, The AI Proficiency Report, June 2026 · n=5,026 · hands-on tested instrument" } },
+  { id: "q26", dim: "D6", text: "Do you use an agentic tool — something that takes multiple steps on your behalf?",
+    opts: [o("Regularly", 100), o("Occasionally", 60), o("Have access, do not use it", 20), o("No access", 0)],
+    bench: { stat: "16%", claim: "actually use an agentic tool, although 69% say their organisation has taken action on agents.", src: "Section, June 2026 · n=5,026 · 82% could not identify what an agent is on a multiple-choice test" } },
+  { id: "q28", dim: "D6", text: "Have you handed off part of a multi-step process to AI and then checked the result at defined points?",
+    opts: [o("Regularly", 100), o("Once or twice", 55), o("Never", 0)] },
+  { id: "q30", dim: "D7", text: "How clear are you on what company or customer data you may and may not put into AI tools?",
+    opts: [o("Completely clear", 100), o("Mostly clear", 70), o("Somewhat clear", 35), o("Not clear", 0)],
+    bench: { stat: "9%", claim: "of individual contributors report company-wide AI governance. 21% say their organisation gives no guidance at all.", src: "Skillsoft Workforce Readiness Report: AI Edition, June 2026 · n=2,000 · press-release grade" } },
+  { id: "q31", dim: "D7", text: "When you share AI-assisted work, do you say AI was involved?",
+    opts: [o("Always where it is relevant", 100), o("Sometimes", 60), o("Rarely", 25), o("Never", 0)] },
+  { id: "q32", dim: "D7", text: "In the last 30 days, did you decide not to use AI for something because of a data, privacy or confidentiality concern?",
+    opts: [o("Yes", 100), o("It never came up", 50), o("No", 0)] }
+];
+
+const STAGES = [
+  { num: "01", name: "Onlooker", range: "0–24", min: 0,
+    warm: "AI is not yet part of how you work. That is a starting point, not a verdict — and it means the largest gains available in this whole model are available to you first.",
+    blunt: "You are not using AI in any meaningful way. Nothing else in this report matters until that changes.",
+    share: "Section tested 5,026 US knowledge workers in June 2026 and found 20.9% were Novices: does not yet have the skills or knowledge to get value out of AI." },
+  { num: "02", name: "Experimenter", range: "25–49", min: 25,
+    warm: "You use AI regularly, but one task at a time. Nothing you have built persists between sessions. This is where almost everyone is, and the way out is a change of habit rather than a training course.",
+    blunt: "You use AI a lot and have built nothing with it. Your direction is thin, you accept first answers, and none of the effort compounds.",
+    share: "73.5% of US knowledge workers land here: uses AI frequently, but for one-off tasks, no repeatable workflows yet. Section, June 2026, n=5,026." },
+  { num: "03", name: "Practitioner", range: "50–69", min: 50,
+    warm: "AI is embedded in repeatable parts of your job. You direct work with real context, iterate by default, and verify anything consequential. You are already unusual.",
+    blunt: "You are competent and you have stopped there. The habits are in place; the leverage is not.",
+    share: "Everyone above the proficiency bar comes to 5.5% combined on Section's tested instrument (n=5,026). Microsoft's looser self-reported bar puts 16% of AI users in its top group. You are somewhere inside that range." },
+  { num: "04", name: "Redesigner", range: "70–84", min: 70,
+    warm: "You change how work gets done, not just how fast it goes. You allocate deliberately between yourself and the machine, and you are producing work that was not previously available to you.",
+    blunt: "You redesign work rather than accelerate it. The remaining gap is that what you have built stops at you.",
+    share: "Microsoft classifies 16% of AI users as Frontier Professionals on this definition — advanced agent use, routine workflow redesign, repeatable practice (n=20,000, self-reported). Section's tested bar puts the equivalent group nearer 5.5%." },
+  { num: "05", name: "Builder", range: "85–100", min: 85,
+    warm: "You build things other people can use: assistants, automations, agents, standards. At this level your constraint stops being personal skill and becomes whether your organisation can absorb what you make.",
+    blunt: "You are at the ceiling this instrument can measure. Your limit is now organisational, not personal.",
+    share: "No study publishes a population share for this band. The closest measured proxy: 3.8% of US knowledge workers can write workable AI assistant instructions (Section, June 2026, n=5,026)." }
+];
+
+const PLAYBOOK = {
+  D4: { focus: "Build a verification habit",
+    why: "Failure here is the expensive kind: wrong work that ships with your name on it. AI users themselves rank quality control of AI output (50%) and critical thinking (46%) as the two skills that matter most as AI takes on more work.",
+    moves: ["Pick one AI output a day that looks finished and find one thing wrong with it before it leaves your hands.", "Ask what would have to be true for this to be wrong before you ask for a revision.", "Verify one factual claim per consequential document — a source, a number, or a colleague who would know."],
+    check: "You can name three specific errors you caught that you would previously have shipped." },
+  D2: { focus: "Direct the work properly",
+    why: "Only 21% of knowledge workers can write an effective prompt in a hands-on test (Section, June 2026). Direction is the cheapest capability to fix and the one every other capability sits on top of.",
+    moves: ["Open every substantial session by stating audience, purpose and constraint in a single line.", "Paste the real source material instead of describing it from memory.", "Set the terms once per session: push back if my assumptions are wrong, flag what you are unsure of."],
+    check: "Your last five substantial sessions each opened with a goal, a format, and a piece of real context." },
+  D3: { focus: "Stop accepting first answers",
+    why: "Iterative conversations show 2.67 fluency behaviours against 1.33 without, and are 5.6x more likely to involve questioning the AI's reasoning (Anthropic, Feb 2026). Iteration is the gateway to judgment, not a nicety.",
+    moves: ["Ban good enough on a first output: always make one improvement pass.", "When something is nearly right, name precisely what is off instead of silently rewriting it yourself.", "Go to a third turn on anything that matters — that is where quality actually appears."],
+    check: "Three or more turns on every piece of work you would put your name to." },
+  D5: { focus: "Redesign one piece of work",
+    why: "Routine workflow redesign is what separates Microsoft's top group from everyone else, and 84% of organisations have not redesigned work around AI at all (Deloitte, Jan 2026). Doing it yourself is uncontested ground.",
+    moves: ["Before each substantial task, take thirty seconds to split it: mine, the AI's, ours.", "Pick one recurring task and change how it is done, not how fast.", "Choose one skill you refuse to outsource and do it unaided each week."],
+    check: "One recurring task in your job demonstrably runs differently than it did ninety days ago." },
+  D6: { focus: "Make something that persists",
+    why: "The widest measured gap in the entire literature: 13% have built an automation and 3.8% can write workable assistant instructions (Section, June 2026). It is also the highest-leverage move available to you.",
+    moves: ["Write standing instructions for your most repetitive task instead of re-prompting it each week.", "Save it as a reusable assistant and use it five times before you judge whether it works.", "Hand one multi-step process to an agent with defined points where you check the result."],
+    check: "One thing runs without you re-explaining it, and you can say what it saves you." },
+  D1: { focus: "Widen where you use it",
+    why: "Frequency is not capability, but it is a floor: you cannot be good at a practice you rarely perform. 52% of US workers use AI at work; roughly 5.5% of knowledge workers test as proficient. The two move almost independently.",
+    moves: ["Take one task you have never tried with AI to it each week.", "Move past writing and lookup: try analysis, planning, and reviewing someone else's work.", "Use it on the work you care about, not only the work you resent."],
+    check: "Weekly use across at least four genuinely different kinds of task." },
+  D7: { focus: "Draw your own data line",
+    why: "Only 9% of individual contributors report company-wide AI governance and 21% get no guidance at all (Skillsoft, June 2026). In practice the judgment is yours, which makes it your risk to manage.",
+    moves: ["Find your organisation's AI data policy this week. If there is not one, write your own line down and hold it.", "Say when AI was materially involved in work you hand to someone else.", "Settle the confidentiality question before you paste, not after."],
+    check: "You can state in one sentence what you will and will not put into an AI tool." }
+};
+
+const KEY = "tn-ai-readiness-v1";
+
+class Component extends DCLogic {
+  state = { screen: "intro", idx: 0, answers: {}, saved: null, copied: false };
+
+  componentDidMount() {
+    try {
+      const raw = window.localStorage.getItem(KEY);
+      if (raw) {
+        const s = JSON.parse(raw);
+        if (s && s.answers && Object.keys(s.answers).length) this.setState({ saved: s });
+      }
+    } catch (e) {}
+    this._key = (e) => {
+      if (this.state.screen !== "quiz") return;
+      const item = ITEMS[this.state.idx];
+      if (e.key === "Enter") { e.preventDefault(); this.next(); return; }
+      const n = parseInt(e.key, 10);
+      if (n >= 1 && n <= item.opts.length) { e.preventDefault(); this.pick(item, n - 1); }
+    };
+    window.addEventListener("keydown", this._key);
+  }
+  componentWillUnmount() { window.removeEventListener("keydown", this._key); }
+
+  persist(answers, idx) {
+    try { window.localStorage.setItem(KEY, JSON.stringify({ answers, idx })); } catch (e) {}
+  }
+
+  pick(item, i) {
+    const answers = { ...this.state.answers };
+    if (item.multi) {
+      const cur = Array.isArray(answers[item.id]) ? answers[item.id].slice() : [];
+      const at = cur.indexOf(i);
+      if (at >= 0) cur.splice(at, 1); else cur.push(i);
+      answers[item.id] = cur;
+      this.persist(answers, this.state.idx);
+      this.setState({ answers });
+    } else {
+      answers[item.id] = i;
+      const nextIdx = this.state.idx + 1;
+      this.persist(answers, Math.min(nextIdx, ITEMS.length - 1));
+      if (nextIdx >= ITEMS.length) this.setState({ answers, screen: "results" });
+      else this.setState({ answers, idx: nextIdx });
+    }
+  }
+
+  next() {
+    const nextIdx = this.state.idx + 1;
+    if (nextIdx >= ITEMS.length) this.setState({ screen: "results" });
+    else { this.persist(this.state.answers, nextIdx); this.setState({ idx: nextIdx }); }
+  }
+  back() {
+    if (this.state.idx === 0) { this.setState({ screen: "intro" }); return; }
+    this.setState({ idx: this.state.idx - 1 });
+  }
+  restart() {
+    try { window.localStorage.removeItem(KEY); } catch (e) {}
+    this.setState({ screen: "quiz", idx: 0, answers: {}, saved: null, copied: false });
+  }
+  begin() {
+    const s = this.state.saved;
+    if (s) this.setState({ screen: "quiz", idx: Math.min(s.idx || 0, ITEMS.length - 1), answers: s.answers || {} });
+    else this.setState({ screen: "quiz", idx: 0 });
+  }
+
+  itemScore(item) {
+    const a = this.state.answers[item.id];
+    if (item.multi) {
+      const n = Array.isArray(a) ? a.length : 0;
+      if (n === 0) return 0;
+      if (n <= 2) return 25;
+      if (n <= 4) return 50;
+      if (n <= 6) return 75;
+      return 100;
+    }
+    if (a === undefined || a === null) return 0;
+    return item.opts[a].score;
+  }
+
+  compute() {
+    const byDim = {};
+    DIMS.forEach(d => { byDim[d.id] = []; });
+    ITEMS.forEach(it => byDim[it.dim].push(this.itemScore(it)));
+    const dimScores = {};
+    DIMS.forEach(d => {
+      const arr = byDim[d.id];
+      dimScores[d.id] = arr.length ? Math.round(arr.reduce((a, b) => a + b, 0) / arr.length) : 0;
+    });
+    let raw = DIMS.reduce((sum, d) => sum + d.w * dimScores[d.id], 0);
+    const adjustments = [];
+    const ans = this.state.answers;
+    const label = (id) => {
+      const it = ITEMS.find(x => x.id === id);
+      const a = ans[id];
+      return it && a !== undefined && a !== null && !it.multi ? it.opts[a].label : null;
+    };
+    if (label("q17") === "Less") { raw -= 5; adjustments.push("−5 points: you scrutinise polished AI output less than a rough draft. Anthropic measured exactly this drop — fact-checking, questioning reasoning and spotting missing context all fall when output looks finished."); }
+    let score = Math.max(0, Math.min(100, Math.round(raw)));
+    if (label("q1") === "Never") { score = Math.min(score, 20); adjustments.push("Capped at 20: you reported no AI use in the last 30 days. You cannot be capable at a practice you do not perform, and a high score here would be the exact self-assessment error the research documents."); }
+    if (label("q30") === "Not clear" && label("q32") === "No") { score = Math.min(score, 60); adjustments.push("Capped at 60: no clarity on what data may go into AI tools, and no instance of declining on privacy grounds. Capability without boundaries is a risk, not a strength, and this score should not read as an endorsement."); }
+    const stage = STAGES.slice().reverse().find(s => score >= s.min) || STAGES[0];
+    return { score, dimScores, adjustments, stage };
+  }
+
+  gapList(dimScores) {
+    return DIMS
+      .map(d => ({ d, recoverable: d.w * (100 - dimScores[d.id]) }))
+      .filter(g => g.recoverable > 0)
+      .sort((a, b) => b.recoverable - a.recoverable)
+      .slice(0, 3);
+  }
+
+  summaryText(r) {
+    const gaps = this.gapList(r.dimScores);
+    const lines = [];
+    lines.push("AI READINESS — INDIVIDUAL CAPABILITY SCORE");
+    lines.push("");
+    lines.push(r.score + "/100 — Stage " + r.stage.num + ", " + r.stage.name + " (band " + r.stage.range + ")");
+    lines.push(r.stage.warm);
+    lines.push("");
+    lines.push("BREAKDOWN");
+    DIMS.forEach(d => lines.push("  " + d.label + " (weight " + Math.round(d.w * 100) + "): " + r.dimScores[d.id] + "/100"));
+    if (r.adjustments.length) { lines.push(""); lines.push("ADJUSTMENTS"); r.adjustments.forEach(a => lines.push("  " + a)); }
+    lines.push("");
+    lines.push("BIGGEST GAPS");
+    gaps.forEach((g, i) => lines.push("  " + (i + 1) + ". " + g.d.label + " — scored " + r.dimScores[g.d.id] + "/100, worth " + Math.round(g.recoverable) + " points"));
+    lines.push("");
+    lines.push("NINETY-DAY PLAN");
+    ["Days 1–30", "Days 31–60", "Days 61–90"].forEach((w, i) => {
+      const g = gaps[i]; if (!g) return;
+      const pb = PLAYBOOK[g.d.id];
+      lines.push("  " + w + " — " + pb.focus);
+      pb.moves.forEach(m => lines.push("    · " + m));
+      lines.push("    Checkpoint: " + pb.check);
+    });
+    lines.push("");
+    lines.push("Scored against Microsoft Work Trend Index 2026, Section AI Proficiency Report 2026, Anthropic AI Fluency Index 2026, Gallup Q2 2026, Skillsoft 2026, Workera 2026, Deloitte 2026. Not a percentile — no published research supports individual percentile claims.");
+    return lines.join("\n");
+  }
+
+  renderVals() {
+    const blunt = (this.props.tone || "warm") === "blunt";
+    const screen = this.state.screen;
+    const base = {
+      isIntro: screen === "intro", isQuiz: screen === "quiz", isResults: screen === "results",
+      benchmarksOn: this.props.showBenchmarks !== false,
+      methodologyOn: this.props.showMethodology !== false,
+      onBegin: () => this.begin(), onRestart: () => this.restart(),
+      onBack: () => this.back(), onNext: () => this.next(),
+      hasSaved: !!this.state.saved,
+      beginLabel: this.state.saved ? "Resume assessment" : "Begin assessment"
+    };
+
+    if (screen === "intro") {
+      return { ...base, progressPct: 0, headerRight: "20 questions · 7 minutes" };
+    }
+
+    if (screen === "quiz") {
+      const item = ITEMS[this.state.idx];
+      const a = this.state.answers[item.id];
+      const sel = item.multi ? (Array.isArray(a) ? a : []) : a;
+      const dim = DIMS.find(d => d.id === item.dim);
+      const opts = item.opts.map((op, i) => {
+        const on = item.multi ? sel.indexOf(i) >= 0 : sel === i;
+        return {
+          label: op.label, key: String(i + 1), onPick: () => this.pick(item, i),
+          bg: on ? "#11100E" : "transparent",
+          fg: on ? BONE : "#B4B0AC",
+          bc: on ? LIME : "#1F1E1C",
+          mbc: on ? LIME : INK6,
+          mbg: on ? LIME : "transparent"
+        };
+      });
+      const count = item.multi ? sel.length : 0;
+      return {
+        ...base,
+        progressPct: Math.round((this.state.idx / ITEMS.length) * 100),
+        headerRight: "Question " + (this.state.idx + 1) + " of " + ITEMS.length,
+        q: {
+          text: item.text, sub: item.sub || "", dimLabel: dim.short,
+          counter: String(this.state.idx + 1).padStart(2, "0") + " / " + ITEMS.length,
+          opts, isMulti: !!item.multi,
+          nextLabel: count ? "Continue with " + count : "Continue"
+        }
+      };
+    }
+
+    const r = this.compute();
+    const gaps = this.gapList(r.dimScores);
+    const dimRows = DIMS.map(d => {
+      const s = r.dimScores[d.id];
+      return {
+        label: d.label, weight: Math.round(d.w * 100), score: s, pct: s,
+        color: s >= 70 ? LIME : s >= 40 ? BONE : INK4
+      };
+    });
+    const phases = ["Days 1–30", "Days 31–60", "Days 61–90"].map((w, i) => {
+      const g = gaps[i];
+      if (!g) return { window: w, focus: "Hold the line", moves: [{ text: "Keep the practices from the previous windows running without slipping." }], checkpoint: "Nothing you built in the first sixty days has quietly stopped." };
+      const pb = PLAYBOOK[g.d.id];
+      return { window: w, focus: pb.focus, moves: pb.moves.map(t => ({ text: t })), checkpoint: pb.check };
+    });
+    const benchmarks = ITEMS.filter(it => it.bench).map(it => {
+      const a = this.state.answers[it.id];
+      return {
+        stat: it.bench.stat, claim: it.bench.claim, src: it.bench.src,
+        you: (a === undefined || a === null) ? "No answer" : it.opts[a].label
+      };
+    });
+    const stageIdx = STAGES.indexOf(r.stage);
+    const distSegments = [
+      { key: "n", label: "20.9% Novice", pct: "20.9%", grow: 20.9, hit: stageIdx === 0 },
+      { key: "e", label: "73.5% Experimenter", pct: "73.5%", grow: 73.5, hit: stageIdx === 1 },
+      { key: "p", label: "5.5% at or above the proficiency bar", pct: "5.5%", grow: 12, hit: stageIdx >= 2 }
+    ].map(s => ({ ...s, bg: s.hit ? LIME : "#11100E", fg: s.hit ? "#000000" : INK4, labelFg: s.hit ? LIME : INK4 }));
+
+    return {
+      ...base,
+      progressPct: 100,
+      headerRight: "Result",
+      scoreText: String(r.score),
+      stage: { num: r.stage.num, name: r.stage.name, range: r.stage.range, blurb: blunt ? r.stage.blunt : r.stage.warm, share: r.stage.share },
+      adjustments: r.adjustments,
+      hasAdjustments: r.adjustments.length > 0,
+      dimRows, phases, benchmarks, distSegments,
+      gaps: gaps.map((g, i) => ({
+        rank: "0" + (i + 1), label: g.d.label, why: PLAYBOOK[g.d.id].why,
+        score: r.dimScores[g.d.id], recoverable: Math.round(g.recoverable)
+      })),
+      copyLabel: this.state.copied ? "Copied to clipboard" : "Copy summary",
+      onCopy: () => {
+        const text = this.summaryText(r);
+        try {
+          navigator.clipboard.writeText(text).then(() => {
+            this.setState({ copied: true });
+            setTimeout(() => this.setState({ copied: false }), 2600);
+          }).catch(() => this.setState({ copied: true }));
+        } catch (e) { this.setState({ copied: true }); }
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

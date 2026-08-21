@@ -1,0 +1,1078 @@
+
+
+Employee AI Readiness Calculator: Evidence-Grounded Build Spec
+Compiled 20 August 2026. Every figure below is traceable to a source I opened. Where I could only reach a press release or third-party coverage, the ledger says so and the figure is caveated accordingly.
+
+1. Source ledger
+#
+Publisher
+Exact title
+Pub. date
+Sample size and composition
+Countries
+Who was surveyed
+Self-report or performance-measured
+Vendor-published? What do they sell?
+Did I read the report?
+S1
+Microsoft (WorkLab)
+2026 Work Trend Index Annual Report: Agents, human agency, and the opportunity for every organization
+5 May 2026
+20,000 full-time knowledge workers who use AI at work; 16,971 with complete data on both readiness axes; 19,854 in the impact model. Separately: trillions of M365 signals, ~105,000 Copilot chats from one week in Feb 2026
+10 markets: AU, BR, FR, DE, IN, IT, JP, NL, UK, US
+AI-using knowledge workers, split into "Leaders" (senior director and above with decision influence) and "Employees." Non-users screened out
+Both, but separately. The segmentation, zones, Frontier Professional markers and Transformation Paradox findings are 100% self-reported. Telemetry is used only for agent growth and Copilot chat classification, and is never joined to the survey
+Yes. Microsoft sells Copilot licences, agent platforms and M365. The finding that organizational readiness (not individual skill or tool access) is the bottleneck is convenient for a vendor whose tools are already bought but underused
+Yes, full report page including complete methodology and endnotes. Link
+S2
+Workera
+2026 AI Skills Enterprise Benchmark Report
+20 May 2026
+88,753 assessments from 32,422 individuals
+Not disclosed in any public source I found. Industries: professional services, pharma, medical, financial services, CPG, US federal government
+Enterprise employees taking assessments; role mix not disclosed
+Performance-measured. Scenario-based, rubric-anchored AI grading with human assessment-scientist oversight, on the Elo platform
+Yes. Workera sells exactly the product this report argues you need: verified skills assessment. Nine days after this report they launched the "AI Readiness Index Bundle." The finding that self-report is worthless and verified assessment is essential is maximally self-serving
+NO. GATED. The report sits behind a HubSpot form. I have the PR Newswire release, the Workera landing page, and third-party coverage (HR Executive, Enterprise DNA). Treat every Workera number below as press-release-grade. PR
+S3
+Skillsoft
+Skillsoft Workforce Readiness Report: AI Edition
+10 June 2026
+2,000 full-time individual contributors, managers and executives
+North America, UK, Germany
+Both ICs and leaders, with most findings broken out by group
+Self-reported throughout
+Yes. Skillsoft (NYSE: SKIL) sells skills-management and training. The three named shortfalls (no skills visibility, training lags rollout, weak governance) map one-to-one onto their "Skills Supply Chain" product pitch
+NO. GATED. Report requires a form. I read the full press release and a detailed Skillsoft blog post carrying additional cross-tabs, plus Personnel Today and ITBrief coverage. PR
+S4
+Kyndryl
+People Readiness Report 2026 (second annual)
+Report page live; press release 25 June 2026
+1,100 senior business and technology leaders
+8: BR, FR, DE, IN, JP, ES, UK, US
+Leaders only. C-suite business (CEO, CFO), C-suite tech (CIO, CTO), senior directors, BU leaders, in banking/financial services, insurance, manufacturing, telecom, healthcare, energy and utilities
+Self-reported, fielded by Edelman Intelligence via online survey and telephone, 24 March to 30 April 2026
+Yes. Kyndryl sells IT services, consulting and change-management. "Pacesetters do change management and governance" is a services pitch
+Partially. The report PDF is ungated but the on-page figures render inside Flourish charts I cannot read. I have the full press release with the numbers and the full methodology text. Report page / PR
+S5
+Deloitte AI Institute
+State of AI in the Enterprise, 2026 edition
+21 January 2026
+3,200+ (one Deloitte-cited figure says 3,235) business and IT leaders directly involved in AI initiatives
+24
+Leaders only: board, C-suite, president, VP, director. Split evenly between IT and line-of-business
+Self-reported
+Yes, professional services. "Talent readiness is 20% and you haven&apos;t redesigned jobs" is a consulting engagement
+Partially. Full report is gated; I read the Deloitte Global and Deloitte US topic pages and the US press release, which carry the specific figures. Regional Deloitte pages carry different numbers for the same question (see Section 8). Global / PR
+S6
+World Economic Forum
+The Future of Jobs Report 2025
+8 January 2025
+1,000+ employers representing 14m+ workers
+Global
+Employers
+Employer-reported projections
+No, not vendor-published
+Report PDF is public and I read the press release plus detailed secondary summaries. Correction you need: there is no "Future of Jobs Report 2026." WEF publishes it biennially; the 2025 edition is current. Several 2026 blog posts and vendor pages mislabel it as "WEF 2026." The Jan 2026 WEF artefacts are Four Futures for Jobs (scenarios, not survey data) and a AI perception gap story. Link
+S7
+Cisco
+Cisco AI Readiness Index (3rd annual)
+14 October 2025
+8,000+ AI/business leaders, 30 markets, 26 industries. Plus a separate Jan 2026 CEO study: 2,511 CEOs at 250+ employee firms, 23 countries, fielded by Opinion Matters
+30 (index); 23 (CEO study)
+Leaders only
+Self-reported, organization-level
+Yes. Cisco sells networking and infrastructure. Unsurprisingly the Index&apos;s headline bottleneck is network and infrastructure readiness
+Partially. The full PDF is public and I have substantial extracts plus the press release and methodology page. PR
+S8
+McKinsey (QuantumBlack)
+The state of AI in 2025: Agents, innovation, and transformation
+5 November 2025
+1,993 participants at all organizational levels, fielded 25 June to 29 July 2025
+Global
+Mixed levels
+Self-reported
+Consulting firm
+Partially (public article + PDF extracts). Correction: there is no "McKinsey State of AI 2026." The Nov 2025 edition is current. A separate State of Organizations 2026 exists (n=10,018 senior leaders, 16 countries, fielded June to Sept 2025) and is frequently confused with it. Link
+S9
+Gallup
+Quarterly workforce AI tracking (Q1 2026 wave and Q2 2026 wave)
+Q1 wave fielded 4 to 19 Feb 2026; Q2 wave reported 21 July 2026
+Q3 2025 n=23,068; Q4 2025 n=22,368; Q1 2026 n=23,717; Q2 2026 n=22,573. Margin of error ±0.9pp
+United States only
+All employed US adults, full and part time, probability-based Gallup Panel
+Self-reported, but the best-sampled self-report in this set by a wide margin
+No. Gallup is a research firm, not an AI vendor
+Partially. I read the Gallup Q4 2025 article in full and have Q1/Q2 2026 figures via AP/Fast Company, Tom&apos;s Hardware, US News and a detailed secondary analysis. Gallup Q4
+S10
+Stanford HAI
+AI Index 2026
+2026
+Not verified by me
+Global
+Mixed
+Mixed
+No
+NO. Only third-party mentions. I did not open it. Do not put Stanford figures in your tool on my say-so. Nothing from S10 enters the benchmark table
+S11
+Section
+The AI Proficiency Report
+June 2026
+5,026 US knowledge workers
+United States
+Knowledge workers across industries and functions, with C-suite / manager / IC splits
+Mixed and this is the point. AI knowledge is tested (multiple choice), AI skill is tested hands-on (write a prompt, write assistant instructions), usage and attitudes and org readiness are self-reported
+Yes. Section sells AI upskilling. "5.5% are proficient and managers are the failure point" sells training and manager enablement
+YES, the full findings page including methodology, the four-level taxonomy and the observed distribution. The deeper PDF is gated but the public page carries the numbers you need. This is the single most useful source for your build. Link
+S12
+Anthropic
+Anthropic Education Report: The AI Fluency Index
+23 February 2026
+9,830 anonymized multi-turn Claude.ai conversations, 7-day window in January 2026
+Six languages verified (EN, FR, ES, ZH, JA, DE)
+Claude.ai users, self-selected, skewing early-adopter (Anthropic says so explicitly)
+Behaviorally observed, via automated binary classifiers on conversation transcripts. Not self-report at all
+Anthropic sells Claude. But this report is unusually well-caveated and its finding (users under-evaluate polished output) is not flattering to the product
+YES, the full report including limitations and footnotes. Link
+S13
+AISA
+The State of AI Fluency 2026 / AI Literacy Report 2026
+June 2026
+412 assessments (fluency), 1,017 assessments (literacy), Feb to Jun 2026
+Not stated
+Self-selected people who chose to take a free online assessment
+Behaviorally assessed via conversational rubric
+Yes, they sell the assessment and a certification
+Partially (public pages). I am listing this only to tell you not to use it. A self-selected convenience sample of 412 cannot support a percentile claim, and they publish percentile tiers anyway. Their own page concedes the true workforce average is likely lower
+S14
+ManpowerGroup
+2026 Global Talent Barometer
+20 January 2026
+Not verified by me
+Global
+Workers
+Self-reported
+Staffing firm
+NO. Press-release only. Used for one contextual figure, flagged as such
+S15
+Mercer
+Global Talent Trends 2026 (preliminary)
+14 January 2026
+~12,000 executives, HR leaders, investors and employees
+Global
+Mixed
+Self-reported
+Consulting/brokerage
+NO. Press-release only. Not used in the benchmark table
+Additional 2026 sources I searched for and am flagging as found-but-excluded: Docebo The AI Readiness Gap (April 2026, 85% of employees say training does not help them use AI in role) is press-release-only and I could not verify its sample; DataCamp&apos;s 59% skills-gap figure appears only in third-party aggregation. Neither enters the benchmark table. IDC&apos;s $5.5tn and 30%-AI-ready figures reach me only through Workera&apos;s own sponsored write-up, which is a vendor summarising a paper it commissioned, so they are excluded entirely.
+
+2. Canonical dimension set
+2a. Frameworks laid side by side
+Framework
+Its dimensions, as published
+Microsoft WTI 2026 "individual readiness" (S1)
+Four composites: AI usage sophistication (Q4), self-efficacy (Q1), proactive AI behaviors (Q6), self-reported value creation (Q22). Plus the three Frontier Professional criteria: advanced agent use for multi-step work; routine workflow redesign; participation in structured repeatable practices that scale beyond the individual
+Anthropic 4D AI Fluency (S12)
+Four competencies (Delegation, Description, Discernment, Diligence) spanning 24 behaviors, of which 11 are conversation-observable, including clarifies goal, specifies format, provides examples, iterates and refines, questions reasoning, identifies missing context, checks facts, sets collaboration terms
+Workera (S2)
+14 AI and data capabilities on a 300-point scale. Publicly named: Data Storytelling Essentials, AI and Data Communication, Responsible AI Essentials, Beyond LLMs (Prompts, Agents and RAG), Deep Learning Fundamentals, Machine Learning Fundamentals, Agentic AI Fluency, Data Visualization and Storytelling, AI Essentials, Generative AI Essentials, Data Fundamentals, AI Fundamentals. I can name roughly 12 and confirm scores for only 5. The full 14-item taxonomy is not published outside the gated report
+Section (S11)
+Five measured characteristics: AI knowledge, AI usage (frequency, depth, sophistication), AI skill (hands-on prompting and automation-building), AI attitudes, organizational AI readiness. The first three feed the proficiency level; the last is explicitly separate
+Cisco (S7)
+Six organizational pillars: strategy, infrastructure, data, talent, governance, culture
+Deloitte (S5)
+Five organizational readiness dimensions: strategy (~40% highly prepared), technical infrastructure (43%), data management (40%), governance (30%), talent (20%)
+Skillsoft (S3)
+Three structural shortfalls: skills visibility, training-to-rollout sequencing, governance consistency. Plus perception items on preparedness, clarity, trust and job-description accuracy
+Kyndryl (S4)
+Workforce readiness, role redesign, change management, governance, trust in autonomous systems
+2b. The canonical set: eight dimensions, seven of which you score
+#
+Canonical dimension
+What it is
+Sources supporting it
+Derived primarily from
+Single-source risk
+D1
+Usage depth and breadth
+How often, and across how many distinct task types, the person actually works with AI
+S1 (usage sophistication composite), S9 (frequency bands, and the breadth-of-use finding), S11 (usage: frequency, depth, sophistication), S2 (assessment engagement)
+WTI + Gallup
+No. Four sources
+D2
+Direction quality
+Setting intent before work: clarifying the goal, specifying format, providing examples, supplying context, stating collaboration terms
+S12 (four of the 11 observable behaviors), S11 (hands-on prompt test), S2 ("Beyond LLMs: Prompts, Agents and RAG")
+Anthropic 4D "Description"
+No. Three sources, one of them behavioral
+D3
+Iteration and refinement
+Treating the first output as a draft and building on it, rather than accepting and moving on
+S12 (the single strongest correlate of every other fluency behavior), S1 (the "thinking partner" framing)
+Anthropic 4D
+Partial flag. Only Anthropic measures it directly. But it is the best-measured thing in this entire literature, so I would keep it and note the dependency
+D4
+Critical evaluation and verification
+Questioning reasoning, spotting missing context, fact-checking, owning the output
+S1 (quality control 50%, critical thinking 46%, 86% treat output as a starting point), S12 (three "discernment" behaviors), S2 (Responsible AI Essentials 229), S11 (AI knowledge test)
+WTI + Anthropic converging
+No. Strongest cross-source agreement in the set
+D5
+Delegation judgment and work redesign
+Deciding deliberately what goes to AI and what stays human, and restructuring the work rather than bolting AI onto it
+S1 (Frontier Professionals 53% vs 33% pause to decide human-vs-AI; 43% vs 30% deliberately work without AI to keep skills sharp; routine workflow redesign is a defining criterion), S5 (84% of orgs have not redesigned jobs), S8 (workflow redesign is the strongest single driver of impact), S4 (61% of orgs have redesigned roles)
+WTI Frontier Professional definition
+No
+D6
+Automation and agent capability
+Building repeatable things: agent use, multi-step workflows, assistant instructions, automations
+S11 (16% use an agentic tool, 13% have built an automation, 3.8% can write workable assistant instructions, 82% cannot identify what an agent is on a multiple-choice test), S2 (13% Accomplished, the lowest of 14 capabilities), S1 (advanced agent use for multi-step work is Frontier criterion one)
+Section + Workera
+No. And this is your widest observed gap, so it discriminates hard
+D7
+Responsible use and data judgment
+Knowing what data can go where, disclosing AI involvement, complying with policy without being told each time
+S2 (Responsible AI Essentials 229 baseline, 25% Accomplished pre-training rising to 81% post), S12 (13 of the 24 4D behaviors are exactly this, and Anthropic explicitly could not observe them), S3 (governance items)
+Workera + Anthropic&apos;s admitted blind spot
+No
+D8
+Diffusion and standard-setting (measure, but do not put in the composite)
+Sharing methods, writing down what works, setting quality bars for others
+S1 only, via Frontier Professional comparisons (team brainstorming 63% vs 32%, sharing tips 61% vs 36%, discussing quality standards 54% vs 29%, documented and repeatable practices 26% vs 19% at team level)
+WTI
+YES, single-source flag. And it is contaminated: whether you share depends heavily on whether your team has any forum for sharing. Measure it, report it, keep it out of the individual score. If you need to cut to seven dimensions entirely, cut this one
+2c. Dimensions in the research that must NOT go in an individual assessment
+These measure the organization. Putting them in an individual score means penalising a person for their employer&apos;s choices.
+Infrastructure, data and network readiness (Cisco pillars 2 and 3; Deloitte&apos;s technical infrastructure at 43% and data management at 40%). Nothing to do with the person.
+AI strategy definition and leadership alignment (Cisco pillar 1; WTI&apos;s 26% who say leadership is clearly aligned; Kyndryl&apos;s strategy items). This is a leadership property.
+Organizational governance maturity (Deloitte 30%; Skillsoft&apos;s 9% of ICs reporting company-wide governance; Kyndryl&apos;s 33% with clear AI decision policies). Note the distinction: whether governance exists is organizational and belongs in your enablement axis. Whether the individual can apply the rules correctly is D7 and is individual.
+Tool access and sanctioned licences (Section: only 53.2% of workers have clear sanctioned access). Absolutely not an individual capability. Section&apos;s own data shows workers with clear access score 43 out of 100 versus 25 without, which is an environment effect masquerading as skill.
+Pilot-to-production rates, ROI, EBIT attribution (McKinsey, Cisco). Firm-level.
+Presence of a Head of AI (Section: 53.2% of workers have none or do not know). Firm-level, and Section shows it moves individual scores by nine points.
+Skills-visibility infrastructure (Skillsoft: only 11% of employees get formal skills assessments). Firm-level, and note the irony that your tool is the fix for this, not a measure of it.
+Anything about headcount, automation forecasts, or job security (Deloitte, WEF, Kyndryl). These belong nowhere near a score you show an individual employee.
+
+3. Enablement axis
+Score this separately, on its own 0 to 100, and never blend it into capability. Four dimensions.
+E1. Manager modelling and expectation setting (weight 30)
+Evidence. Microsoft&apos;s separate People Science study of 1,800 workers globally found that when managers actively modelled AI use, employees reported a 17-point lift in AI value, a 22-point lift in critical thinking about their AI use, and a 30-point lift in trust in agentic AI. Section found workers whose managers expect and require AI use score 1.5x higher in AI proficiency and are 2.7x more likely to be excited about AI than workers whose managers set no expectations. Section also found only 21.3% of managers had demonstrated their own AI use to their team in the past 30 days, and 37.5% had done none of demonstrate, ask, or discuss. In WTI, Frontier Professionals were far more likely to say their manager openly uses AI (85% vs 64%) and sets quality standards for AI work (83% vs 57%).
+Why it outweighs the others: it is the only enablement factor measured with a direct effect size on tested individual proficiency (Section) as well as on self-reported value (Microsoft).
+E2. Incentives and evaluation (weight 25)
+Evidence. This is the sharpest finding in the whole corpus. WTI: only 13% of AI users say they are rewarded for reinventing work with AI when results are not immediately met, while 65% fear falling behind if they do not adapt and 45% say it feels safer to focus on current goals than to redesign work. Frontier Professionals are 2x more likely to say they are rewarded for reinvention regardless of outcome (26% vs 11%). Leaders are also 2x more likely than employees to say so (21% vs 10%). Section: only 7% of managers require AI use and tie it to performance evaluations (they state 7.7% elsewhere on the same page). Deloitte: only 30% of organizations are providing performance-based incentives for leveraging AI.
+Interpretation for your build: the incentive item is the highest-signal, lowest-cost question in the entire enablement axis, because the global base rate is so low (13%) that almost any positive answer is diagnostic.
+E3. Team norms and psychological safety around redesigning work (weight 20)
+Evidence. WTI: Frontier Professionals are more likely to say their manager creates space for experimentation (84% vs 61%) and encourages more ambitious work redesign (87% vs 61%); their teams brainstorm process changes together (63% vs 32%) and share AI tips, agents, learnings and mistakes (61% vs 36%). Microsoft&apos;s People Science study found that when managers created psychological safety around experimentation, employees reported up to 20 points higher AI readiness and value, and were 1.4x more likely to be high-frequency users of agentic AI. Leaders were more likely than employees to report feeling safe suggesting new ways of working with AI (81% vs 67%).
+E4. Governance clarity and sanctioned access (weight 25)
+Evidence. Skillsoft: only 9% of individual contributors and 12% of leaders report company-wide AI governance; about 30% say guidance varies by team and is undocumented; 21% of ICs say there is no guidance at all. Section: only 53.2% of workers have clear sanctioned access to AI tools, and workers with clear access score 43 out of 100 versus 25 without, a 1.7x gap; workers at organizations with a formal AI strategy score 43 versus 26 without (1.6x); workers who received agent-specific training score 44 versus 25 (1.8x). Kyndryl: only 33% of organizations have clear policies on which decisions AI can and cannot make, and 27% maintain a registry and monitoring for their AI systems.
+The headline justification for keeping the axes separate
+WTI tested 29 factors (10 organizational, 9 individual, 10 demographic) against a 10-item self-reported AI impact composite, using random forest permutation importance cross-validated by elastic net and gradient-boosted trees. All three model families produced the same ranking, with held-out test R² of 0.680, 0.689 and 0.690. The result: organizational factors accounted for 67% of the importance versus 32% for individual mindset and behavior, and the strongest single factor (organizational AI culture) was about two and a half times as strong a signal as the top individual factor.
+Read that claim carefully before you build on it, because the report&apos;s own methodology note undercuts the press framing. Those are normalized permutation-importance shares, not variance explained. Every predictor and the outcome were self-reported by the same person at the same moment, which invites common-method bias. Microsoft states plainly: "Values show a statistical association, not a causal effect." The correlation between the two readiness dimensions is r = 0.55, meaning the axes are related but far from redundant, which is itself the strongest empirical argument for scoring them separately: a single blended number would throw away the ~70% of variance that is not shared.
+Section&apos;s data is the better causal-ish support because its dependent variable is tested proficiency rather than self-reported impact: the 43-vs-25 and 44-vs-25 gaps are environment differences showing up in hands-on test performance.
+
+4. Question bank
+34 candidate items. Response scales are mobile-friendly. "Global comparison" marks whether a published figure exists that you could legitimately show an employee alongside their answer.
+D1. Usage depth and breadth
+ID
+Wording
+Scale
+Scoring key
+Source
+Global comparison
+Q1
+In the last 30 days, how often did you use an AI assistant for work?
+Never / A few times / Weekly / A few times a week / Daily
+0 / 25 / 50 / 75 / 100
+S9 uses this exact frequency ladder
+YES. Gallup Q2 2026 (US, n=22,573): 52% use AI at least a few times a year, 30% frequently (a few times a week or more), 15% daily
+Q2
+Which of these have you used AI for in the last 30 days? (select all) Writing or editing / Research or search / Analysis of data / Summarising documents / Coding or scripting / Planning or project work / Customer or client communication / Design or visual work / None of these
+Count of distinct types, 0 to 8
+0=0, 1-2=25, 3-4=50, 5-6=75, 7-8=100
+S9&apos;s breadth finding; S11 use-case taxonomy
+PARTIAL. Section: 61% use AI for "looking things up," ~50% to revise their own writing, ~33% to create first drafts. Gallup Q2 2026: 51% writing/editing, 49% search/research, 39% general assistance. Categories do not match exactly, so present as directional
+Q3
+Roughly what share of your total work time last week involved AI in some way?
+None / Under 10% / 10-25% / 26-50% / Over 50%
+0 / 25 / 50 / 75 / 100
+S1 usage sophistication composite
+NO. No published distribution. Do not invent one
+Q4
+In the last 30 days, did you use AI for a task you had never used it for before?
+Yes / No
+100 / 0
+S1 proactive AI behaviors (Q6 in their instrument)
+NO
+D2. Direction quality
+ID
+Wording
+Scale
+Scoring key
+Source
+Global comparison
+Q5
+Think of your last substantial AI session. Did you state the goal or desired outcome before asking for the work?
+Yes, explicitly / Roughly / No
+100 / 50 / 0
+S12 behavior "clarifies goal"
+PARTIAL. Anthropic reports this behavior increases by +14.7pp in artifact-producing conversations but does not publish its absolute prevalence in the text of the report
+Q6
+In the last 30 days, how many times did you give an AI an example of the output you wanted before asking for the work?
+0 / 1-2 / 3-5 / 6+
+0 / 33 / 66 / 100
+S12 "provides examples"
+PARTIAL. Same limitation as Q5 (+13.4pp in artifact conversations; absolute rate not published in text)
+Q7
+Do you ever tell the AI how you want it to work with you (for example, "push back if my assumptions are wrong," "show your reasoning first," "tell me what you are uncertain about")?
+Usually / Sometimes / Rarely / Never
+100 / 66 / 33 / 0
+S12 "sets collaboration terms"
+YES, and it is a great one. Anthropic: users set collaboration terms in only 30% of conversations
+Q8
+When you ask for something with a specific structure (length, format, sections), do you say so up front?
+Always / Usually / Sometimes / Rarely
+100 / 75 / 40 / 0
+S12 "specifies format"
+PARTIAL (+14.5pp in artifact conversations; absolute not published in text)
+Q9
+In the last 30 days, roughly how many times did you paste background material (a doc, a spec, prior work) into an AI session before asking for output?
+0 / 1-3 / 4-10 / 11+
+0 / 33 / 66 / 100
+S12 context-provision behaviors
+NO
+D3. Iteration and refinement
+ID
+Wording
+Scale
+Scoring key
+Source
+Global comparison
+Q10
+Think of your last three AI sessions. In how many did you go back and forth more than twice to improve the answer?
+0 / 1 / 2 / 3
+0 / 33 / 66 / 100
+S12 "iteration and refinement"
+YES. Anthropic: 85.7% of 9,830 multi-turn Claude.ai conversations showed iteration and refinement. Heavy caveat: their denominator was already filtered to multi-turn substantive exchanges, so 85.7% is not a workforce base rate
+Q11
+When an AI&apos;s first answer is roughly right but not good enough, what do you usually do?
+Refine it with the AI / Fix it myself / Use it as is / Give up and start over
+100 / 60 / 0 / 30
+S12
+NO
+Q12
+In the last 30 days, how many times did you tell an AI it got something wrong and ask it to try again?
+0 / 1-3 / 4-10 / 11+
+0 / 40 / 75 / 100
+S12 iteration + discernment overlap
+NO
+D4. Critical evaluation and verification
+ID
+Wording
+Scale
+Scoring key
+Source
+Global comparison
+Q13
+Do you treat AI output as a starting point you remain responsible for, or as a finished answer?
+Always a starting point / Usually / Depends / Usually finished
+100 / 70 / 40 / 0
+S1
+YES. WTI: 86% of AI users say they treat AI output as a starting point, not a final answer, and stay responsible for the thinking
+Q14
+In the last 30 days, how many times did you independently verify a factual claim an AI made (checked a source, ran the numbers, asked a colleague)?
+0 / 1-3 / 4-10 / 11+
+0 / 40 / 75 / 100
+S12 "checks facts"
+PARTIAL. Anthropic reports fact-checking falls 3.7pp in artifact conversations but does not publish the absolute rate in the report text
+Q15
+In the last 30 days, how many times did you ask an AI to explain why it reached an answer?
+0 / 1-2 / 3-5 / 6+
+0 / 40 / 75 / 100
+S12 "questions reasoning"
+PARTIAL. Anthropic: conversations with iteration are 5.6x more likely to involve questioning reasoning; artifact conversations are 3.1pp less likely
+Q16
+In the last 30 days, how many times did you notice an AI output was missing important context and say so?
+0 / 1-2 / 3-5 / 6+
+0 / 40 / 75 / 100
+S12 "identifies missing context"
+PARTIAL. Anthropic: 4x more likely in iterative conversations; 5.2pp less likely in artifact conversations
+Q17
+When AI produces something that looks polished and professional, do you scrutinise it more, the same, or less than a rough draft?
+More / The same / Less
+100 / 50 / 0
+S12&apos;s central finding
+YES, and this is your best single diagnostic item. Anthropic measured that when Claude produces artifacts, users become more directive but less evaluative on all three discernment behaviors. The behaviorally correct answer ("more") is the one most people do not do
+Q18
+Which two skills do you think matter most as AI takes on more of the work? (pick two from a list of eight, including quality control of AI output and critical thinking)
+Match / partial / no match
+100 / 50 / 0
+S1
+YES. WTI: quality control of AI output 50%, critical thinking 46%, topping the list among AI users
+D5. Delegation judgment and work redesign
+ID
+Wording
+Scale
+Scoring key
+Source
+Global comparison
+Q19
+Before starting a piece of work, do you deliberately pause to decide what the AI should do and what you should do?
+Routinely / Sometimes / Rarely / Never
+100 / 60 / 25 / 0
+S1 Frontier Professional marker
+YES. WTI: 53% of Frontier Professionals vs 33% of non-Frontier Professionals say they intentionally pause before starting work to decide what should be done by AI versus a human
+Q20
+Do you intentionally do some work without AI to keep your own skills sharp?
+Regularly / Occasionally / No
+100 / 50 / 0
+S1
+YES. WTI: 43% of Frontier Professionals vs 30% of non-Frontier Professionals
+Q21
+In the last 90 days, have you changed how a recurring task in your job gets done because of AI (not just done the same task faster)?
+Yes, more than one / Yes, one / No
+100 / 70 / 0
+S1 Frontier criterion two; S8 workflow redesign finding
+PARTIAL. WTI reports Frontier Professionals routinely redesign workflows but publishes no clean single percentage for the general population. Deloitte&apos;s 84%-have-not-redesigned figure is organization-level, not individual, so do not present it as an employee comparison
+Q22
+Describe, in one or two sentences, one task in your job that AI should not do, and why.
+Free text, LLM-scored
+See rubric P3
+S1&apos;s human-judgment framing
+NO
+Q23
+In the last 30 days, how many times did you produce work you could not have produced a year ago?
+Never / Once or twice / Several times / Regularly
+0 / 40 / 75 / 100
+S1 value creation composite (Q22 in their instrument)
+YES. WTI: 58% of AI users say they are producing work they could not have produced a year ago, rising to 80% among Frontier Professionals
+Q24
+Has AI let you spend more time on higher-value work?
+Yes clearly / Somewhat / Not really / No
+100 / 66 / 33 / 0
+S1
+YES. WTI: 66% of AI users say AI has allowed them to spend more time on high-value work
+D6. Automation and agent capability
+ID
+Wording
+Scale
+Scoring key
+Source
+Global comparison
+Q25
+In the last 90 days, have you set up anything that runs without you re-prompting it each time (a saved assistant, a custom GPT or Gem, an automation, a scheduled agent)?
+Yes, more than one / Yes, one / No / Not sure what this means
+100 / 70 / 20 / 0
+S11
+YES. Section: 13% of US knowledge workers have set up any kind of automated workflow as their most advanced AI use
+Q26
+Do you use an agentic tool (something that takes multiple steps on your behalf, such as Claude Code, Copilot Studio, an agent builder, or similar)?
+Regularly / Occasionally / Have access, do not use / No access
+100 / 60 / 20 / 0
+S11; S1 Frontier criterion one
+YES. Section: 69% of workers report their organization has taken some action on agents, but only 16% actually use an agentic tool
+Q27
+In your own words, what is an AI agent?
+Free text, LLM-scored
+See rubric P2
+S11
+YES, and it is brutal. Section: fewer than 10% give a directionally correct free-text answer, and 82% cannot identify what an agent is even on multiple choice
+Q28
+Have you ever handed off part of a multi-step process to AI and then checked the result at defined points?
+Regularly / Once or twice / Never
+100 / 55 / 0
+S1 Frontier criterion one
+NO
+Q29
+Has an AI ever monitored something and taken or triggered an action for you?
+Yes / No
+100 / 0
+S11 expert profile
+PARTIAL. Section: 6 in 10 of the "experts" they identified have set an AI to monitor data and trigger an action. This is a comparison against the top ~5.5%, not against everyone, and must be labelled that way
+D7. Responsible use and data judgment
+ID
+Wording
+Scale
+Scoring key
+Source
+Global comparison
+Q30
+How clear are you on what company or customer data you may and may not put into AI tools?
+Completely clear / Mostly / Somewhat / Not clear
+100 / 70 / 35 / 0
+S3; S2 Responsible AI Essentials
+YES, on the environment side. Skillsoft: only 9% of ICs report company-wide AI governance; 21% say their organization provides no AI guidance whatsoever
+Q31
+When you share AI-assisted work, do you say AI was involved?
+Always where relevant / Sometimes / Rarely / Never
+100 / 60 / 25 / 0
+S12 (one of the 13 behaviors Anthropic explicitly could not observe)
+NO, and Anthropic says why: these behaviors occur outside the chat interface and are "arguably some of the most consequential dimensions of AI fluency." Your survey can measure what their telemetry could not. That is a real contribution, not a gap
+Q32
+In the last 30 days, did you decide not to use AI for something because of a data, privacy or confidentiality concern?
+Yes / No / Never came up
+100 / 0 / 50
+S2 Responsible AI; S3 trust items
+NO
+Performance-based items
+These are the three the whole instrument rests on, because every source that measured both found self-report and tested skill diverge sharply. Section: 54% of knowledge workers rate themselves AI-proficient while roughly 10% test as proficient (their published tested figure is 5.5% at the strict bar). Workera: only 11% of individuals accurately assess their own proficiency and nearly 7 in 10 over- or under-estimate. Skillsoft: 91% of HR professionals believe employees overstate their skill proficiency.
+P1. Prompt-writing task (D2)
+Prompt shown to employee: "Your manager asks for a one-page summary of last quarter&apos;s results for the exec team, who have 90 seconds to read it. Write the instruction you would give an AI. Do not write the summary itself. 60 seconds."
+LLM grading rubric, 0 to 5:
++1 states the audience and their constraint
++1 states the output format and length
++1 specifies what to include or exclude, or what "good" looks like
++1 supplies or explicitly requests the source material rather than assuming the AI has it
++1 sets a quality or verification condition (flag uncertainty, cite sources, ask before assuming)
+Score 0 to 2 = Novice band, 3 = Developing, 4 to 5 = Strong
+Grader instruction: score only what is written. Do not credit implied intent. Do not reward length.
+Comparison figure available: YES. Section: 21% of workers can write an effective prompt, up from 7% in October 2025. Note the six-month doubling; this benchmark decays fast and you should re-source it each cycle.
+P2. Agent definition (D6)
+"In one or two sentences, in your own words: what is an AI agent, and how is it different from a chatbot?"
+LLM grading rubric, 0 to 3:
++1 conveys multi-step or autonomous execution toward a goal rather than single-turn response
++1 conveys tool use, action-taking, or effect on external systems
++1 conveys that a human sets the objective and reviews or bounds the result
+Score 0 = incorrect or "not sure"; 1 = partial; 2 to 3 = directionally correct
+Grader instruction: accept plain-language answers. Do not require vendor terminology. Reject answers that describe only a smarter chatbot.
+Comparison figure available: YES. Section: fewer than 10% give a directionally correct free-text answer.
+P3. Assistant instruction task (D6, secondary D2)
+"Write the standing instructions you would give an AI assistant that handles your recurring weekly [reporting / triage / drafting] task, so it produces usable output without you re-explaining each time. 3 minutes."
+LLM grading rubric, 0 to 5:
++1 defines the role and scope of the task
++1 defines inputs the assistant should expect and where they come from
++1 defines the output format concretely
++1 defines at least one constraint, exclusion or escalation rule ("if X is missing, ask")
++1 defines a quality bar or review step
+Score 3 or higher = "workable," matching Section&apos;s published threshold
+Comparison figure available: YES, and it is the most discriminating number in this document. Section: only 3.8% of respondents provided workable assistant instructions (scored 3 out of 5 or higher) in hands-on testing. Section used a 5-point scale with a 3-point pass bar, which is why my rubric mirrors that structure. This is the closest thing to a directly comparable published performance benchmark that exists.
+Items I recommend you do not use
+"How confident do you feel using AI?" Skillsoft found 24% of ICs strongly agree their employer prepared them while 77% of leaders think they did, a 53-point perception gap, and ManpowerGroup found technology confidence fell 18% the year AI-specific proficiency measures were introduced. Confidence moves inversely to knowledge at the low end. It is noise.
+"Do you think AI will replace your job?" Emotionally loaded, unrelated to capability, and will suppress honest answers on everything after it.
+Anything asking employees to rate their own proficiency level directly. That is the exact measure all three tested-vs-self-report sources show is broken.
+
+5. Weighting and scoring model
+Individual Capability Score (ICS), 0 to 100
+Dimension
+Weight
+Rationale
+Evidence-derived or judgment call?
+D4 Critical evaluation and verification
+20
+The only dimension with converging support from a survey (WTI: quality control 50% and critical thinking 46% rank as the top two skills that matter more as AI takes on work) and behavioral telemetry (Anthropic: discernment behaviors decline exactly where output looks most finished). It is also the dimension where failure is most costly, since it is the one that produces wrong work that ships
+Evidence-derived on rank order. The specific number 20 is a judgment call
+D2 Direction quality
+15
+Four of Anthropic&apos;s 11 observable fluency behaviors sit here. Section&apos;s tested prompt-writing pass rate (21%) shows it discriminates. Workera&apos;s "Beyond LLMs: Prompts, Agents, RAG" is one of its two weakest capabilities at 185 out of 300
+Evidence-derived on inclusion; number is judgment
+D3 Iteration and refinement
+15
+Anthropic&apos;s finding is the strongest single quantitative relationship in the corpus: iterative conversations show 2.67 fluency behaviors versus 1.33, are 5.6x more likely to involve questioning reasoning and 4x more likely to identify missing context. Iteration appears to be the behavioral gateway to discernment
+Evidence-derived, and the best-evidenced weight here
+D5 Delegation judgment and work redesign
+15
+Workflow redesign is a defining Frontier Professional criterion (S1) and McKinsey identifies it as among the strongest contributors to business impact (S8). But both measure it at organization level or by self-report, so I will not weight it above evaluation
+Judgment call, informed by two sources that measure the wrong unit
+D6 Automation and agent capability
+15
+Two independent measured sources put the base rate at 13% (Workera Accomplished in agentic; Section built an automation) and Section&apos;s 3.8% assistant-instruction pass rate makes it the widest observed capability gap. Widest gap means highest discrimination across your 250 people
+Evidence-derived on discrimination value
+D1 Usage depth and breadth
+10
+Deliberately capped low. Adoption is not capability. Gallup shows 52% of US workers use AI while Section shows 5.5% are proficient; the two moved almost independently. Frequency is a necessary-not-sufficient input, so it earns a floor, not a heavy weight
+Evidence-derived on the decision to cap it; the 10 is judgment
+D7 Responsible use and data judgment
+10
+Workera&apos;s Responsible AI Essentials is one of the three highest baselines at 229 out of 300, meaning it discriminates poorly at the top. But it is also the dimension with a hard downside, so it gets a modest weight plus a gate
+Judgment call. Low weight because of the high baseline; gated because of asymmetric risk
+D8 Diffusion and standard-setting
+0 (reported, not scored)
+Single-source (WTI) and environment-contaminated. Report it as a badge or a team-level metric
+Judgment call, stated as such
+Formula.
+ICS = 0.20·D4 + 0.15·D2 + 0.15·D3 + 0.15·D5 + 0.15·D6 + 0.10·D1 + 0.10·D7
+Each dimension score is the mean of its item scores, on 0 to 100. Performance items P1, P2 and P3 are rescaled to 0 to 100 and given double weight within their dimension (P1 within D2, P2 and P3 within D6), because they are the only items in the instrument not subject to the self-report inflation that Section, Workera and Skillsoft all document.
+Gating and penalty logic
+Frequency floor. If Q1 = "Never," cap ICS at 20 and route to a distinct message. You cannot be capable at a practice you do not perform, and a high self-rated score from a non-user is the precise failure mode Workera&apos;s 11%-accurate-self-assessment finding predicts.
+Responsible-use gate. If Q30 = "Not clear" and Q32 = "No," cap ICS at 60 regardless of other scores. Rationale: a high-capability employee with no data boundaries is your highest-risk individual, and the score should not read as an endorsement. This is a judgment call with no direct research support; I am applying an asymmetric-risk principle, not a finding.
+Polish penalty. If Q17 = "Less," subtract 5 from ICS. Rationale: Anthropic measured this exact behavior declining in artifact conversations (missing context 5.2pp, fact-checking 3.7pp, questioning reasoning 3.1pp). The 5-point size is a judgment call; the direction is evidence-derived.
+Performance-item floor. If all three performance items score 0, cap ICS at 40 no matter what the self-report items say. This is your single best defence against the 54%-say-proficient / 5.5%-test-proficient gap.
+No enablement in the composite. Ever. If you blend them you will tell a skilled person in a badly-run team that they are the problem, which is the exact inversion of the WTI&apos;s central finding.
+Enablement Environment Score (EES), 0 to 100
+EES = 0.30·E1 + 0.25·E2 + 0.25·E4 + 0.20·E3
+Report as a second number with its own label. Leadership aggregate view should show the ICS-by-EES scatter, which is the WTI quadrant logic applied to your own 250 people, and is the single most actionable artefact this tool can produce.
+
+6. Stages and bands
+Five stages on the ICS.
+Stage
+ICS range
+Behavioral description
+Closest published comparable
+Observed or modeled?
+1. Onlooker
+0 to 24
+Uses AI rarely or never. Cannot describe what an agent does. No verification habit because there is little output to verify
+Section: 20.9% of US knowledge workers are Novices ("does not have the skills and knowledge needed to get value out of AI"), n=5,026, June 2026
+OBSERVED. Section published a real four-level distribution from a mixed tested/self-report instrument
+2. Experimenter
+25 to 49
+Uses AI regularly but for one-off tasks. Prompts are thin. Accepts first outputs more often than not. No repeatable workflow
+Section: 73.5% are Experimenters ("uses AI frequently, but for one-off tasks, no repeatable workflows yet")
+OBSERVED
+3. Practitioner
+50 to 69
+AI is embedded in repeatable parts of the job. Directs work with context and format. Iterates by default. Verifies on anything consequential
+Section&apos;s Levels 3 and 4 combined are 5.5%, described as "meets the bar for AI proficiency." Section does not split 3 from 4 publicly
+OBSERVED as a combined 5.5% ceiling for stages 3+4+5. Any split of that 5.5% across your three upper stages would be MODELED and I am not constructing one
+4. Redesigner
+70 to 84
+Restructures how work gets done, not just how fast. Pauses to allocate work between human and AI. Produces work that was not previously possible
+WTI: 16% of AI users are Frontier Professionals (3,233 of 20,000), defined by advanced agent use and routine workflow redesign and participation in scalable repeatable practices. Note this is 16% of AI users, not of all workers
+OBSERVED, but for a different denominator and a looser (self-reported) bar than Section&apos;s. The two are not reconcilable and you should show both
+5. Builder
+85 to 100
+Builds things others use: assistants, automations, agents, standards. Has set AI to monitor and act
+Section: 3.8% can write workable assistant instructions; 13% have built any automation; 16% use an agentic tool. Among Section&apos;s identified experts, 6 in 10 have set AI to monitor and trigger action and 9 in 10 report taking on new types of tasks
+OBSERVED for the component behaviors. There is no published population share for a "Builder" stage as I have defined it. The 3.8% is the tightest published proxy and should be labelled as a proxy, not as the stage share
+The one thing you must not do here. Do not tell an employee "you are in the top X%." No source in this corpus publishes an individual-level percentile distribution on a continuous scale. Section publishes four bucket shares. Workera publishes three band definitions (Beginning 1 to 100, Developing 101 to 200, Accomplished 201 to 300) and two band-crossing rates (13% Accomplished in agentic, 25% rising to 81% in Responsible AI), but no distribution. WTI publishes five zone shares on a composite normalized 0 to 1 within each market, not a percentile table. AISA publishes percentile tiers from a self-selected sample of 412, which is why AISA is in the ledger as a do-not-use.
+What you can legitimately say: "Roughly 1 in 5 knowledge workers scores in this band" (Section, cited). What you cannot say: "You are at the 73rd percentile."
+
+7. Benchmark table
+Everything here I verified in a source I opened. Nothing modeled. Nothing interpolated.
+Figure
+Population it describes
+Source
+Pub. date
+Sample
+One-line caveat
+16% of AI users are Frontier Professionals
+AI-using knowledge workers in 10 markets
+Microsoft WTI 2026
+5 May 2026
+3,233 of 20,000
+Self-reported classification; denominator excludes non-users of AI entirely
+19% Frontier / 10% Blocked Agency / 5% Unclaimed Capacity / 16% Stalled / 50% Emergent
+AI-using knowledge workers, plotted on individual x organizational readiness
+Microsoft WTI 2026
+5 May 2026
+16,971
+Both axes self-reported, normalized 0 to 1 within market before pooling; r = 0.55 between axes
+67% organizational vs 32% individual share of AI impact
+Same
+Microsoft WTI 2026
+5 May 2026
+19,854
+Permutation-importance shares, not variance explained. Microsoft states these are associations, not causal effects. All predictors and outcome self-reported at the same moment
+13% are rewarded for reinventing work with AI when results are not met
+AI-using knowledge workers
+Microsoft WTI 2026
+5 May 2026
+20,000
+Self-reported perception of employer practice
+65% fear falling behind; 45% say it feels safer to focus on current goals
+Same
+Microsoft WTI 2026
+5 May 2026
+20,000
+Attitudinal
+26% say leadership is clearly and consistently aligned on AI
+Same
+Microsoft WTI 2026
+5 May 2026
+20,000
+Employee perception of leadership, not measured alignment
+86% treat AI output as a starting point, not a final answer
+Same
+Microsoft WTI 2026
+5 May 2026
+20,000
+Self-reported. Anthropic&apos;s behavioral data suggests the real rate of evaluation is lower, especially on polished output
+50% name quality control of AI output / 46% critical thinking as the human skills that matter more
+Same
+Microsoft WTI 2026
+5 May 2026
+20,000
+Multi-select opinion item
+58% produce work they could not have a year ago (80% among Frontier Professionals)
+Same
+Microsoft WTI 2026
+5 May 2026
+20,000
+Self-assessed counterfactual
+66% say AI lets them spend more time on high-value work
+Same
+Microsoft WTI 2026
+5 May 2026
+20,000
+Self-reported
+53% vs 33% pause to decide human-vs-AI; 43% vs 30% deliberately work without AI
+Frontier vs non-Frontier Professionals
+Microsoft WTI 2026
+5 May 2026
+20,000
+Comparison is between two self-classified groups
+85% vs 64% manager openly uses AI; 83% vs 57% manager sets quality standards; 84% vs 61% manager creates space to experiment; 87% vs 61% manager encourages ambitious redesign; 26% vs 11% rewarded for reinvention
+Frontier vs non-Frontier Professionals
+Microsoft WTI 2026
+5 May 2026
+20,000
+Employee perception of manager, not manager behavior
+63% vs 32% team brainstorms AI opportunities; 61% vs 36% shares tips and mistakes; 54% vs 29% discusses quality standards; 26% vs 19% documented repeatable practices at team level
+Frontier vs non-Frontier Professionals
+Microsoft WTI 2026
+5 May 2026
+20,000
+As above
+17-point lift in AI value, 22-point in critical thinking, 30-point in trust when managers model AI use; up to 20 points and 1.4x agentic frequency from psychological safety
+Global employees
+Microsoft People Science Agentic Teaming & Trust Survey (via WTI 2026)
+July 2025 fielding
+1,800 (819 leaders, 520 managers, 461 ICs)
+Different, smaller, older study than the WTI itself. Do not present as WTI data
+49% of Copilot chats support cognitive work; 19% working with people, 17% producing work, 15% finding information
+Microsoft 365 Copilot users, North America, commercial (excl. EDU)
+Microsoft WTI 2026
+5 May 2026
+~105,000 chats, one week Feb 2026
+Share of classified user goals, not time spent or session count. Copilot users only
+5.5% meet the AI proficiency bar; 73.5% Experimenters; 20.9% Novices
+US knowledge workers
+Section, The AI Proficiency Report
+June 2026
+5,026
+Proficiency level built from usage, knowledge and hands-on skill. US-only. Vendor sells upskilling
+21% can write an effective prompt (up from 7% in Oct 2025)
+Same
+Section
+June 2026
+5,026
+Hands-on test. Tripled in six months, so this benchmark decays fast
+3.8% can write workable AI assistant instructions (3 of 5 or higher)
+Same
+Section
+June 2026
+5,026
+Hands-on test. Your closest available comparator for a performance item
+16% use an agentic tool; 13% have built an automation; 69% say their org has taken some agent action; 22% say their org has done nothing on agents
+Same
+Section
+June 2026
+5,026
+Self-reported usage; org actions are employee-perceived
+<10% define an AI agent correctly in free text; 82% cannot identify one on multiple choice
+Same
+Section
+June 2026
+5,026
+Tested. The two figures use different formats and are not contradictory
+67% use AI at least weekly (up from 55% in Oct 2025); 36.7% daily (up from 22.5%)
+Same
+Section
+June 2026
+5,026
+Knowledge workers only. Much higher than Gallup because the population is narrower
+61% use AI to look things up; ~50% to revise their writing; ~33% to create first drafts
+Same
+Section
+June 2026
+5,026
+Self-reported use cases
+1.5x proficiency and 2.7x excitement when managers expect and require AI use
+Same
+Section
+June 2026
+5,026
+Correlational
+Scores of 43 vs 25 (clear tool access), 44 vs 25 (agent training), 43 vs 26 (formal AI strategy), 42 vs 33 (has a Head of AI), all out of 100
+Same
+Section
+June 2026
+5,026
+Correlational. Environment effects on tested proficiency, which makes these the strongest enablement evidence available
+7% of managers require AI use and tie it to performance evaluation (stated as 7.7% elsewhere in the same report)
+US managers
+Section
+June 2026
+subset of 5,026
+Two figures published on one page; use 7% and note the discrepancy
+21.3% of managers demonstrated their own AI use to their team in the past 30 days; 37.5% did none of demonstrate, ask or discuss; 33% of managers use AI daily
+US managers
+Section
+June 2026
+subset of 5,026
+Self-reported manager behavior
+82% of C-suite excited about AI vs 30% of ICs; 8% of C-suite anxious vs 22% of ICs; 57% of C-suite say AI is widely integrated vs 18% of ICs
+US knowledge workers by level
+Section
+June 2026
+5,026
+Attitudinal
+85.7% of conversations show iteration and refinement
+Claude.ai multi-turn conversations
+Anthropic, AI Fluency Index
+23 Feb 2026
+9,830
+Denominator is already filtered to substantive multi-turn exchanges. This is not a workforce base rate. Early-adopter skew acknowledged by Anthropic
+Iterative conversations show 2.67 fluency behaviors vs 1.33 without; 5.6x more likely to question reasoning; 4x more likely to identify missing context
+Same
+Anthropic
+23 Feb 2026
+8,424 iterative vs 1,406 non-iterative
+Correlational. Binary present/absent classification loses nuance
+Artifact conversations: clarify goal +14.7pp, specify format +14.5pp, provide examples +13.4pp, iterate +9.7pp, but identify missing context -5.2pp, check facts -3.7pp, question reasoning -3.1pp
+Same
+Anthropic
+23 Feb 2026
+1,209 artifact vs 8,621 non-artifact
+Users may be evaluating outputs outside the conversation (running code, testing) in ways the method cannot see
+Users set the terms of collaboration in only 30% of conversations
+Same
+Anthropic
+23 Feb 2026
+9,830
+As above
+12.3% of conversations involved artifacts
+Same
+Anthropic
+23 Feb 2026
+9,830
+Claude.ai only
+52% of US workers use AI at work at least a few times a year; ~30% frequently; 15% daily; 47% say their org has integrated AI
+All employed US adults
+Gallup Q2 2026
+21 July 2026
+22,573, ±0.9pp
+The best sampling frame in this corpus. Whole US workforce, not knowledge workers, so lower than Section
+50% total users, 28% frequent, 13% daily (Q1 2026); 46% / 26% / 12% (Q4 2025); 45% / 23% / 10% (Q3 2025)
+Same
+Gallup
+Feb 2026 wave, Jan 2026 publication
+23,717 (Q1); 22,368 (Q4); 23,068 (Q3)
+Quarterly trend, useful for setting your own 90-day movement expectations
+49% of US workers say they never use AI in their role (Q4 2025)
+Same
+Gallup
+25 Jan 2026
+22,368
+Whole workforce
+86% of employees use AI at work but only 24% feel fully equipped; 77% of leaders believe employees are set up for success (a 53-point gap)
+ICs, managers and execs in NA, UK, DE
+Skillsoft
+10 June 2026
+2,000
+Gated report; press-release grade. Skillsoft&apos;s own blog uses "managers" where the PR says "leaders" for the same 77%
+11% of employees receive formal skills assessments; 16% get training before AI tools are rolled out (23% of leaders); 69% are only somewhat or not very clear which skills matter (vs 43% of leaders who are very clear)
+Same
+Skillsoft
+10 June 2026
+2,000
+As above
+9% of ICs and 12% of leaders report company-wide AI governance; ~30% say guidance varies by team and is undocumented; 21% of ICs say no guidance at all
+Same
+Skillsoft
+10 June 2026
+2,000
+As above
+59% of employees cite lack of time as the primary barrier to building skills (58% of leaders)
+Same
+Skillsoft
+10 June 2026
+2,000
+As above
+28% strongly agree their job description reflects their day-to-day work
+Same
+Skillsoft
+10 June 2026
+2,000
+As above
+231 Data Storytelling Essentials, 230 AI and Data Communication, 229 Responsible AI Essentials, 185 Beyond LLMs (Prompts, Agents, RAG), 163 Deep Learning Fundamentals, all out of 300
+Enterprise employees taking Workera assessments
+Workera
+20 May 2026
+88,753 assessments from 32,422 individuals
+Press-release grade. Only 5 of 14 capability scores published. Sample is self-selecting enterprises that bought an assessment platform, which is not a general workforce
+Bands: Beginning 1 to 100, Developing 101 to 200, Accomplished 201 to 300
+Same
+Workera
+20 May 2026
+as above
+Band definitions are published; the distribution across bands is not
+13% Accomplished in agentic capability pre-upskilling (lowest of 14)
+Same
+Workera
+20 May 2026
+as above
+The PR headline says "Agentic AI"; the PR body attaches the same 13% to "Beyond LLMs." See Section 8
+25% Accomplished in Responsible AI pre-training, rising to 81% post
+Same
+Workera
+20 May 2026
+as above
+Post-training figure describes people who completed a Workera upskilling program, a self-selected subgroup
+11% of individuals can accurately assess their own skill level; nearly 7 in 10 over- or under-estimate
+Workera-assessed individuals
+Workera (citing its own prior research)
+20 May 2026
+not stated
+Sample and date for this specific figure not disclosed. Use directionally only
+91% of HR professionals believe employees overstate their skill proficiency
+HR professionals
+Skillsoft (Global Skills Intelligence Survey, via 2026 blog)
+2025/2026
+not stated
+Belief, not measurement
+Talent readiness 20% (lowest of five dimensions, down 2pp YoY); strategy ~40%, infrastructure 43%, data 40%, governance 30%
+Enterprise leaders, 24 countries
+Deloitte
+21 Jan 2026
+3,200+
+Leader self-assessment of their own organization
+84% of organizations have not redesigned jobs or the nature of work around AI
+Same
+Deloitte
+21 Jan 2026
+3,200+
+Organization-level. Do not show to an individual as a personal comparison
+Insufficient worker skills is the single biggest barrier to integrating AI into workflows; top responses: educate for AI fluency 53%, upskilling/reskilling strategies 48%, hire specialists 36%, redesign career paths 33%, performance-based incentives for AI use 30%
+Same
+Deloitte
+21 Jan 2026
+3,200+
+Deloitte&apos;s Middle East page publishes materially different percentages for the same question. See Section 8
+Worker sentiment: 13% highly enthusiastic, 55% open to exploring, 21% would rather not but will if required, 4% actively distrust
+Non-technical workers, as reported by leaders
+Deloitte (via third-party summary)
+21 Jan 2026
+3,200+ leaders
+This is leaders characterising their workers, not workers reporting on themselves. Weak. I would not put it in an employee-facing screen
+23% of organizations say their workforce is fully ready for AI, down 6 points from 2025; 79% agree AI speed will outpace their workforce, governance and operating models; 52% find it harder to find AI skills than a year ago
+Senior leaders, 8 countries, 6 industries
+Kyndryl
+25 June 2026
+1,100
+Leaders only. No employee voice in this study at all
+61% have redesigned roles; 24% creating new AI-management roles; a third have fully implemented human-AI collaboration training
+Same
+Kyndryl
+25 June 2026
+1,100
+Leader-reported
+33% have clear policies on which decisions AI can and cannot make; 27% use a registry and monitoring for all AI systems; 25% completely trust AI without human oversight; 81% expect agents to make impactful decisions within a year
+Same
+Kyndryl
+25 June 2026
+1,100
+Leader-reported
+9% of organizations are Pacesetters (redesign roles + change management + workforce readiness); 1.5x more likely to achieve AI revenue growth, 1.6x better innovation
+Same
+Kyndryl
+25 June 2026
+1,100
+Correlational and vendor-defined segment
+13% of organizations are Cisco Pacesetters (stable across 3 years); 75% of Pacesetters report AI proficiency among staff vs 16% of others; 99% have a defined AI strategy vs 58% overall; 91% have a change-management plan vs 35%
+Organizations, 30 markets
+Cisco AI Readiness Index
+14 Oct 2025
+8,000+ leaders
+Organization-level, leader self-assessment. The 75%-vs-16% staff proficiency figure is leaders rating their own staff, not tested
+59 of every 100 workers globally will need reskilling or upskilling by 2030; 11 unlikely to receive it; 39% of core skills expected to change by 2030 (down from 44% in 2023); skills gaps cited by 63% of employers as the top barrier
+Global employers
+WEF Future of Jobs Report 2025
+8 Jan 2025
+1,000+ employers
+This is the 2025 report. There is no 2026 edition. Projections, not measurements
+88% of organizations regularly use AI in at least one function; only 7% have fully scaled AI; ~6% are AI high performers; high performers ~3x more likely to have fundamentally redesigned workflows; 21% have fundamentally redesigned at least some workflows
+Organizations globally
+McKinsey State of AI in 2025
+5 Nov 2025
+1,993
+This is the 2025 report. The 21% figure is from the March 2025 edition, so date it carefully
+
+8. Contradictions and confidence
+Where sources disagree
+1. What share of workers are "capable"? Three answers, three methods.
+Section: 5.5% proficient (US knowledge workers, hands-on tested, n=5,026)
+Microsoft: 16% Frontier Professionals (AI users in 10 markets, self-classified, n=20,000)
+Workera: 13% Accomplished in agentic capability (enterprise assessment-takers, performance-measured, n=88,753 assessments)
+Likely methodological reason: three different constructs, three different denominators, two different measurement modes. Section&apos;s denominator is all knowledge workers including non-users; Microsoft&apos;s excludes non-users entirely, which mechanically inflates its share. Microsoft&apos;s bar is self-reported behavior ("do you routinely redesign workflows?"); Section&apos;s requires passing a hands-on test. Workera&apos;s population is employees at companies that bought an assessment platform, a positively selected group. The convergence around 5% to 16% despite all that is more interesting than the spread. For your tool, use Section&apos;s 5.5% as the conservative anchor and Microsoft&apos;s 16% as the optimistic one, and show both.
+2. Workera&apos;s Deep Learning Fundamentals: 163 or 142? The PR Newswire release says 163. HR Executive, writing from the full report with a chart credit, says Deep Learning Fundamentals averaged 142 across enterprise employees. Likely reason: the 163 is probably the overall benchmark and the 142 an enterprise-only cut, or one is best-in-class-inclusive. Cannot resolve without the gated report. Use 163 and cite the press release; do not use 142 without access.
+3. Workera: is the 13% for "Agentic AI" or "Beyond LLMs"? The headline of Workera&apos;s own release says "Only 13% of Enterprise Employees Possess The Critical Skills To Understand and Work With AI Agents" and the lede attributes 13% to Agentic AI skills. The body of the same release attributes 13% to "Beyond LLMs: Prompts, Agents, and Retrieval-Augmented Generation (RAG) (185). Only 13% of employees are Accomplished in the latter." These may be the same capability under two names, or two capabilities with the same figure. Cite it as "13% Accomplished in Workera&apos;s agentic/prompting capability" and footnote the ambiguity. This is exactly the press-release-versus-report distinction your brief asked me to police.
+4. Workera: Data Visualization upskilling improvement, 72% or 77%? PR Newswire says 72%; HR Executive says 77%. Same likely cause as (2). Use 72%.
+5. Microsoft&apos;s own fielding dates disagree with themselves. The methodology section says the survey ran 18 February to 7 April 2026. The chart footnote on the Transformation Paradox visualization says 18 February to 20 April 2026. A 13-day discrepancy in the same document. Immaterial to your build, but it tells you how much copy-editing rigor to assume elsewhere.
+6. Anthropic&apos;s own footnote disagrees with its body text. The report says the sample is from a 7-day window in January 2026. Footnote 2 says indicators "were calculated across a one-week sample (January 20–26, 2025)." Almost certainly a typo for 2026 given the report date and the model versions used. Flag it if anyone challenges the citation.
+7. Skillsoft: "leaders" or "managers" for the 77%? The press release says 77% of leaders. Skillsoft&apos;s own blog and Personnel Today both render it as 77% of managers. These are different populations in a study that explicitly separates ICs, managers and executives. Use "leaders," which is the press release&apos;s wording, and note the ambiguity. It matters for your build because if you benchmark manager-level respondents against it you may be comparing against executives.
+8. Deloitte&apos;s talent-strategy percentages differ by region page. Deloitte Global, US, Australia, CE and Luxembourg all publish: educate for fluency 53%, upskilling 48%, hire specialists 36%, career paths 33%, incentives 30%. Deloitte Middle East publishes: upskilling 61%, educate 51%, incentives 48%, career paths 47%, reimagine org 40%, hire 30%. Reason: almost certainly a regional cut of the same global survey, mislabelled on the ME page as the headline figures. Use the Global page figures.
+9. Section&apos;s own manager-incentive figure appears twice with two values. "Only 7% of managers require AI use and tie it to performance evaluations" in Key Finding 4; "only 7.7% of managers tie AI use to performance evaluations" in the recommendations. Rounding, most likely. Use 7.7% if you need precision, 7% if you need a clean number, and never present both.
+10. Weekly AI use: Section&apos;s 67% vs Gallup&apos;s ~30% frequent. Not actually a contradiction. Section surveys US knowledge workers; Gallup surveys all employed US adults including production and service roles, where Gallup separately shows adoption is far lower. Your startup population is closer to Section&apos;s. Use Section for capability comparisons and Gallup for "the whole economy" framing, and never mix them in one sentence.
+11. Two reports that do not exist. Your brief lists a "WEF Future of Jobs report" and "McKinsey State of AI," both of which several 2026 vendor pages and blogs cite as "2026" editions. Neither has a 2026 edition. WEF&apos;s is January 2025; McKinsey&apos;s is November 2025. If a source you encounter cites "WEF Future of Jobs 2026" or "McKinsey State of AI 2026," it is repeating an error, and that is a useful marker for source quality.
+Confidence per canonical dimension
+Dimension
+Confidence
+Why
+D4 Critical evaluation
+HIGH
+Converging evidence from a 20,000-person survey and a 9,830-conversation behavioral study, pointing the same direction from opposite methods
+D3 Iteration and refinement
+HIGH
+The single best-quantified relationship in the corpus (2.67 vs 1.33, 5.6x, 4x), behaviorally observed, stability-checked across days and six languages
+D6 Automation and agent capability
+HIGH
+Two independent tested sources land on 13%, plus Section&apos;s 3.8% hands-on figure. Also the widest gap, so most discriminating
+D2 Direction quality
+MEDIUM-HIGH
+Strong construct support (4 of 11 Anthropic behaviors, a Section hands-on test) but Anthropic publishes absolute prevalences only in a chart image, so I have deltas without levels for most behaviors
+D1 Usage depth and breadth
+MEDIUM-HIGH
+Excellent measurement (Gallup&apos;s probability panel, ±0.9pp) but weak construct validity as capability. High confidence in the numbers, low confidence that they mean skill
+D5 Delegation judgment and work redesign
+MEDIUM
+Multiple sources agree it matters, but every one of them measures it either at organization level (Deloitte, McKinsey, Kyndryl) or by self-report from a self-classified group (WTI). No tested measure exists
+D7 Responsible use and data judgment
+MEDIUM
+Workera measures it well (229 baseline, 25% to 81% movement) but that is press-release grade. Anthropic explicitly could not observe any of the 13 responsibility behaviors. Skillsoft covers the environment, not the person
+D8 Diffusion and standard-setting
+LOW
+Single source, self-reported, and confounded with whether the organization provides any venue for sharing. This is why it is measured but not scored
+
+9. Gaps
+What the published research cannot give you
+#
+Gap
+Can your own data close it?
+1
+Individual-level percentile distributions on any continuous scale. Section publishes four bucket shares and subgroup mean scores (43 vs 25 and so on) but no percentiles. Workera publishes band boundaries but no distribution across them. WTI publishes five zone shares on a within-market normalized composite. Nobody publishes a percentile table
+YES, and this is your strongest argument for building the tool. After cycle one you have an internal distribution for 250 people. After cycle two you have movement. Internal percentiles are more useful to your employees than global ones anyway, because they compare like with like. Do not attempt external percentiles, ever
+2
+A validated item bank. No source publishes its actual question wording. WTI names its question numbers (Q1, Q4, Q6, Q11, Q12, Q14, Q19, Q22, Q27) but not the items. Section names its five characteristics but not the instrument. Workera&apos;s assessments are proprietary
+PARTIALLY. You cannot recover their items, but after two cycles you can compute your own item-total correlations and drop items that do not discriminate. Two cycles at n=250 is thin for classical item analysis but adequate to spot dead items
+3
+Reliability and validity statistics. No test-retest reliability, no internal consistency, no measurement invariance across roles or tenure, from any source
+PARTIALLY, and slowly. With 90-day cycles you get test-retest-ish data after cycle two, but confounded with real change. Alpha per dimension is computable from cycle one. Invariance testing needs more than 250 people
+4
+Absolute prevalence of 8 of Anthropic&apos;s 11 fluency behaviors. The prevalence chart is an image. I can give you iteration (85.7%), collaboration terms (30%) and artifacts (12.3%), plus the artifact deltas, but not the standalone rates for clarifies goal, specifies format, provides examples, checks facts, questions reasoning, identifies missing context
+NO, not internally. But it may be closeable externally: the values are in a published chart on a public page and someone with the image can read them off. Worth 10 minutes before your build
+5
+Workera&apos;s full 14-capability taxonomy and all 14 scores. I can name roughly 12 capabilities and confirm 5 scores
+NO. Closeable only by downloading the gated report or asking Workera. Given that they sell the assessment, expect a sales conversation
+6
+Any benchmark for a startup of ~250 people. Every population here is either large enterprise (Workera, Deloitte, Kyndryl, Cisco) or a national workforce sample (Gallup, Section). WTI notes 53% of Frontier Professionals work at companies with 500+ employees, which implies size effects but does not quantify them for smaller firms
+YES for your own trend line, NO for external comparison. Accept that you are benchmarking against large-enterprise and national numbers and label them as such on screen
+7
+90-day movement expectations. Nothing tells you what a normal quarter of improvement looks like. The two available anchors are Section&apos;s prompt-writing rate tripling from 7% to 21% in eight months, and Workera&apos;s claim that manufacturing active learners moved from 145 to 226 (Developing to Accomplished) in an average 10.7-day assessment cycle
+YES, after two cycles, and this is the second-strongest argument for the tool. Note that Workera&apos;s 10.7-day figure describes people enrolled in a structured upskilling program, not a general population, so it is not your baseline
+8
+Any causal evidence. Every relationship in this corpus is correlational and every source that says so says so. WTI: "statistical association, not a causal effect." Anthropic: "The relationships we identify are correlational"
+PARTIALLY. With 90-day cycles and staggered manager-enablement interventions across teams you could run a genuine stepped-wedge design internally. Nobody in the published literature has done this. It would be a real finding
+9
+Whether individual capability predicts anything at your company. All outcome measures here are self-reported perceptions of impact
+YES, and this is the most valuable thing you could build toward. Join ICS to something real at 90 or 180 days (cycle time, output volume, quality review pass rate, whatever your business already measures). Two cycles is too few; four gets you something
+10
+The 13 Anthropic 4D behaviors nobody can observe (disclosure of AI involvement, considering consequences of sharing AI output, and so on)
+YES. A survey can ask what telemetry cannot see. Q31 and Q32 are your first attempt. Anthropic calls these "arguably some of the most consequential dimensions of AI fluency," so this is not a consolation prize
+11
+Manager behavior as reported by managers vs by their reports. Every manager-support figure here (WTI, Section, Microsoft People Science) is employee perception. Section has manager self-report too, but the two are never joined
+YES, easily, and it is cheap. At 250 people you can join every employee&apos;s E1 rating to their actual manager. That gives you manager-level enablement scores nobody has published. It is also politically explosive, so decide the disclosure rules before you field it, not after
+12
+Sub-scores for the 5.5%. Section does not split Practitioner from Expert publicly, so your stages 3, 4 and 5 have one combined published ceiling and no internal splits
+YES after cycle one. Your own distribution across those three stages is yours to observe. Just never present a modeled split of Section&apos;s 5.5% as if it were theirs
+Two things worth saying plainly before you hand this to a builder
+The Section report is the spine of this build, not the Microsoft one, despite Microsoft being the priority source in your brief. Microsoft has the better sample, the better segmentation logic and the better enablement argument, and you should take its two-axis structure wholesale. But every capability number in it is self-reported by people who self-classified into the categories being compared. Section tested people. Anthropic watched people. Those two are what your performance items and your stage thresholds should be calibrated against.
+And the 13% incentive figure is the number to put in front of leadership, not any capability figure. WTI found that 65% of AI users fear falling behind while only 13% are rewarded for reinventing work when results are not immediate, and that Frontier Professionals are twice as likely to say they are rewarded regardless of outcome. Section found 7.7% of managers tie AI use to performance evaluation. If your 250-person aggregate shows a healthy capability distribution and a broken E2 score, the tool has done its job on the first run, and the fix costs nothing but a change to how people are evaluated.
